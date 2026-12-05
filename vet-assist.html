@@ -21,13 +21,12 @@
   <nav class="menu" id="menu" aria-label="منوی اصلی">
     <a href="index.html">خانه</a>
     <a href="apps.html" class="on" aria-current="page">نرم‌افزارها</a>
-    <a href="customization.html">شخصی‌سازی و پشتیبانی</a>
-    <a href="deployment.html">آنلاین یا سرور داخلی</a>
     <a href="about.html">درباره ما</a>
-    <a href="contact.html">تماس</a>
+    <a href="customization.html">پشتیبانی</a>
+    <a href="contact.html">راه‌های ارتباطی</a>
   </nav>
   <a class="btn btn-blue" href="contact.html">درخواست دمو</a>
-  <button class="burger" aria-label="باز کردن منو" aria-expanded="false" aria-controls="menu"><span></span></button>
+  <button class="burger" aria-label="باز کردن منو" aria-expanded="false" aria-controls="menu"><span class="bars"></span><b>منو</b></button>
 </div></header>
 <div class="page-hero">
   <div class="deco" style="top:-40px;left:6%;width:220px;height:220px" aria-hidden="true"><svg aria-hidden="true"><use href="assets/icons.svg#i-paw"/></svg></div>
@@ -45,16 +44,15 @@
   </div>
 </div></section>
 <section class="s tight"><div class="wrap">
-  <h2 class="t rv">نگاهی به صفحه‌ها</h2>
-  <p class="sub rv">عکس صفحه‌های واقعی برنامه به‌زودی اینجا قرار می‌گیرد</p>
-  <div class="grid3">
-    <div class="rv"><div class="shot "><div class="bar"><i></i><i></i><i></i></div>
-<div class="screen"><div class="side"></div><div class="main"><div class="wide"></div><div></div><div></div></div></div>
-<div class="cap">صفحه‌ی پرونده و مراجعه</div></div></div><div class="rv"><div class="shot "><div class="bar"><i></i><i></i><i></i></div>
-<div class="screen"><div class="side"></div><div class="main"><div class="wide"></div><div></div><div></div></div></div>
-<div class="cap">صفحه‌ی نوبت‌دهی</div></div></div><div class="rv"><div class="shot "><div class="bar"><i></i><i></i><i></i></div>
-<div class="screen"><div class="side"></div><div class="main"><div class="wide"></div><div></div><div></div></div></div>
-<div class="cap">صفحه‌ی گزارش‌ها</div></div></div>
+  <h2 class="t rv">نگاهی به بخش‌های برنامه</h2>
+  <p class="sub rv">با کشیدن یا با دکمه‌ها بین بخش‌ها حرکت کنید</p>
+  <div class="vs" id="vs">
+    <div class="shot"><div class="bar"><i></i><i></i><i></i></div><div class="vstage"><figure class="vslide" data-cap="پرونده و مراجعه"><img src="assets/vet/records.png" alt="نمایی از بخش پرونده و مراجعه در Vet Assist" width="1200" height="750" loading="lazy"><figcaption><b>پرونده و مراجعه</b><span>ثبت پرونده‌ی بیمار و سابقه‌ی مراجعه‌ها</span></figcaption></figure><figure class="vslide" data-cap="نوبت‌دهی"><img src="assets/vet/appointments.png" alt="نمایی از بخش نوبت‌دهی در Vet Assist" width="1200" height="750" loading="lazy"><figcaption><b>نوبت‌دهی</b><span>برنامه‌ی نوبت‌ها و ویزیت‌ها</span></figcaption></figure><figure class="vslide" data-cap="صورتحساب و صندوق"><img src="assets/vet/billing.png" alt="نمایی از بخش صورتحساب و صندوق در Vet Assist" width="1200" height="750" loading="lazy"><figcaption><b>صورتحساب و صندوق</b><span>صورتحساب و کار با صندوق</span></figcaption></figure><figure class="vslide" data-cap="انبار و داروخانه"><img src="assets/vet/inventory.png" alt="نمایی از بخش انبار و داروخانه در Vet Assist" width="1200" height="750" loading="lazy"><figcaption><b>انبار و داروخانه</b><span>کالا، موجودی و داروخانه</span></figcaption></figure></div></div>
+    <div class="car-ctrl">
+      <button class="arrow" id="vs-prev" type="button" aria-label="قبلی"><svg class="ico" aria-hidden="true"><use href="assets/icons.svg#i-chev-r"/></svg></button>
+      <div class="dots" id="vs-dots"></div>
+      <button class="arrow" id="vs-next" type="button" aria-label="بعدی"><svg class="ico" aria-hidden="true"><use href="assets/icons.svg#i-chev-l"/></svg></button>
+    </div>
   </div>
 </div></section>
 <section class="s tight" style="padding-bottom:0"><div class="wrap"><div class="cta rv">
@@ -64,18 +62,14 @@
 </div></div></section>
 
 
-<footer class="bot"><div class="wrap">
-  <div class="cols">
-    <div>
-      <div class="brand"><img src="assets/logo.svg" alt="" width="44" height="44"><div><b>LOTUS</b><small>Technology for your business</small></div></div>
-      <p class="about">نرم‌افزارهای تخصصی مدیریت کسب‌وکار؛ هر نرم‌افزار برای یک صنف، با زبان و فرایند همان صنف.</p>
-    </div>
-    <div><h4>صفحه‌ها</h4><ul>
-      <li><a href="index.html">خانه</a></li><li><a href="apps.html">نرم‌افزارها</a></li><li><a href="customization.html">شخصی‌سازی و پشتیبانی</a></li><li><a href="deployment.html">آنلاین یا سرور داخلی</a></li>
-    </ul></div>
-    <div><h4>Lotus</h4><ul>
-      <li><a href="vet-assist.html">Vet Assist</a></li><li><a href="about.html">درباره ما</a></li><li><a href="contact.html">درخواست دمو و تماس</a></li>
-    </ul></div>
+<footer class="bot"><div class="wrap foot">
+  <a class="brand" href="index.html" aria-label="Lotus - صفحه اصلی"><img src="assets/logo.svg" alt="" width="44" height="44"><div><b>LOTUS</b><small>Technology for your business</small></div></a>
+  <nav class="flinks" aria-label="پیوندهای پایین صفحه">
+    <a href="index.html">خانه</a><a href="apps.html">نرم‌افزارها</a><a href="about.html">درباره ما</a><a href="customization.html">پشتیبانی</a><a href="contact.html">راه‌های ارتباطی</a>
+  </nav>
+  <div class="social" aria-label="شبکه‌های اجتماعی">
+    <a id="soc-instagram" href="#" aria-label="اینستاگرام" title="اینستاگرام"><svg class="ico" aria-hidden="true"><use href="assets/icons.svg#i-instagram"/></svg></a>
+    <a id="soc-telegram" href="#" aria-label="تلگرام" title="تلگرام"><svg class="ico" aria-hidden="true"><use href="assets/icons.svg#i-telegram"/></svg></a>
   </div>
   <div class="copy">© Lotus — همه‌ی حقوق محفوظ است</div>
 </div></footer>
