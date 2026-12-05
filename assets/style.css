@@ -180,3 +180,68 @@ footer p.about{font-size:14px;margin-top:12px;max-width:340px}
  .rv{opacity:1;transform:none;transition:none}
  .carousel .card{transition:none}
 }
+
+/* ---- wrapping: خط‌های متوازن‌تر ---- */
+h1,h2,h3{text-wrap:balance}
+p,.sub,.f span,.card p{text-wrap:pretty}
+.hero h1 .hl{white-space:nowrap}
+.hero h1 .l2{display:block}
+
+/* ---- موبایل: فشرده‌تر و کوچک‌تر ---- */
+@media(max-width:600px){
+ body{font-size:15px;line-height:1.8}
+ .wrap{padding:0 18px}
+ .nav{height:62px}
+ .brand img{width:36px;height:36px}
+ .brand b{font-size:18px}
+ .brand small{font-size:9px}
+ nav.menu{top:62px;padding:4px 18px 12px}
+ nav.menu a{padding:10px 0}
+ .hero .wrap{padding-top:32px;padding-bottom:36px;gap:26px}
+ .hero h1{font-size:25px;line-height:1.55;margin-bottom:10px}
+ .hero h1 .l2{display:inline}
+ .hero p{font-size:14.5px;margin-bottom:20px}
+ .hero .btns{gap:10px}
+ .btn{padding:9px 20px;font-size:14px}
+ .shot{padding:10px;border-radius:18px}
+ .shot.tilt{transform:none}
+ .shot .screen{height:150px;padding:8px;gap:8px;grid-template-columns:48px 1fr}
+ .shot .main{grid-template-rows:40px 1fr;gap:8px}
+ .shot .cap{font-size:11px;margin-top:6px}
+ section.s{padding:36px 0}
+ section.s.tight{padding-top:0}
+ h2.t{font-size:22px;margin-bottom:6px}
+ .sub{font-size:14px;margin-bottom:22px}
+ .carousel{height:262px}
+ .carousel .card{width:230px;height:228px;top:12px;padding:20px 18px}
+ .card{padding:20px 18px;border-radius:18px}
+ .card.big{padding:22px 18px}
+ .card .ci{width:44px;height:44px;font-size:23px;margin-bottom:10px;border-radius:13px}
+ .card h3{font-size:17px}
+ .card p{font-size:13.5px}
+ .grid2,.grid3,.grid4{gap:12px}
+ .f{padding:15px;gap:12px;border-radius:15px}
+ .f .d{width:40px;height:40px;font-size:20px;border-radius:12px}
+ .f span{font-size:13px;line-height:1.7}
+ .page-hero .wrap{padding-top:30px;padding-bottom:30px}
+ .page-hero h1{font-size:23px;margin-bottom:4px}
+ .page-hero p{font-size:14px}
+ .crumb{font-size:12px;margin-bottom:6px}
+ .split{gap:22px}
+ .split h2{font-size:21px;margin-bottom:8px}
+ .mode{padding:22px 18px;border-radius:18px}
+ .mode .mi{width:48px;height:48px;font-size:24px;margin-bottom:10px;border-radius:14px}
+ .mode h3{font-size:18px}
+ .cta{padding:34px 18px;border-radius:20px}
+ .cta h2{font-size:21px}
+ .cta p{margin-bottom:18px;font-size:14px}
+ .form{padding:20px 16px;border-radius:18px}
+ .form label{margin:10px 0 4px;font-size:13.5px}
+ .form input,.form select,.form textarea{padding:10px 12px;font-size:14.5px}
+ .channel{padding:14px}
+ footer.bot{padding:28px 0 18px;margin-top:36px}
+ footer .cols{gap:18px;padding-bottom:16px}
+ footer p.about{font-size:13px;margin-top:8px}
+ footer h4{margin-bottom:6px}
+ footer ul{font-size:13.5px}
+}
