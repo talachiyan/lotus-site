@@ -114,31 +114,62 @@
 
   /* شبکه‌های اجتماعی پایین صفحه */
   var S = window.LOTUS_SOCIAL || {};
-  ['instagram', 'telegram'].forEach(function (k) {
+  ['instagram', 'whatsapp', 'bale', 'telegram'].forEach(function (k) {
     var el = document.getElementById('soc-' + k);
     if (!el) return;
     if (S[k]) { el.href = S[k]; el.target = '_blank'; el.rel = 'noopener noreferrer'; }
     else { el.classList.add('off'); el.setAttribute('aria-disabled', 'true'); el.addEventListener('click', function (e) { e.preventDefault(); }); }
   });
 
+  /* متن‌های متغیر زیر معرفی در صفحه‌ی اصلی (ترتیب تصادفی) */
+  var rot = document.getElementById('rot');
+  if (rot) {
+    var lines = [
+      'هر محصول برای یک صنف؛ با زبان و فرایند همان صنف',
+      'شخصی‌سازی کامل بخش‌ها، نقش‌ها، فرم‌ها، تعرفه‌ها، گزارش‌ها و چاپ‌ها',
+      'پشتیبانی شبانه‌روزی، در تمام ساعات شبانه‌روز',
+      'امنیت و ردیابی: ورود شخصی، دسترسی بر اساس نقش، ثبت تغییرات',
+      'آنلاین و از هر دستگاه، یا نصب روی سرور خودتان',
+      'Vet Assist: مدیریت کلینیک و بیمارستان دامپزشکی، ساخته شده و در حال استفاده',
+      'Lab Assist، Food Assist و Gym Assist به‌زودی'
+    ];
+    var order = [], pos = 0, span = rot.querySelector('span');
+    function reshuffle(last) {
+      order = lines.map(function (_, i) { return i; });
+      for (var i = order.length - 1; i > 0; i--) { var j = Math.floor(Math.random() * (i + 1)); var t = order[i]; order[i] = order[j]; order[j] = t; }
+      if (order[0] === last && order.length > 1) { var t2 = order[0]; order[0] = order[1]; order[1] = t2; }
+      pos = 0;
+    }
+    function nextLine() {
+      if (pos >= order.length) reshuffle(order[order.length - 1]);
+      return lines[order[pos++]];
+    }
+    reshuffle(-1);
+    span.textContent = nextLine();
+    if (!reduce) {
+      setInterval(function () {
+        rot.classList.add('swap');
+        setTimeout(function () { span.textContent = nextLine(); rot.classList.remove('swap'); }, 450);
+      }, 3800);
+    }
+  }
+
   /* صفحه‌ی تماس */
   var C = window.LOTUS_CONTACT || {};
-  var list = document.getElementById('channels');
-  if (list) {
-    var rows = [];
-    if (C.whatsapp) rows.push(['واتساپ', C.whatsapp, 'https://wa.me/' + C.whatsapp.replace(/\D/g, '')]);
-    if (C.telegram) rows.push(['تلگرام', '@' + C.telegram.replace(/^@/, ''), 'https://t.me/' + C.telegram.replace(/^@/, '')]);
-    if (C.email) rows.push(['ایمیل', C.email, 'mailto:' + C.email]);
-    rows.forEach(function (r) {
-      var el = document.createElement('a');
-      el.className = 'channel'; el.href = r[2]; el.target = '_blank'; el.rel = 'noopener';
-      el.innerHTML = '<div class="d"><svg class="ico"><use href="assets/icons.svg#i-message"/></svg></div><div><b></b><span></span></div>';
-      el.querySelector('b').textContent = r[0];
-      el.querySelector('span').textContent = r[1];
-      list.appendChild(el);
-    });
-    if (!rows.length) list.parentNode.removeChild(list);
-  }
+  document.querySelectorAll('[data-ch]').forEach(function (el) {
+    var k = el.getAttribute('data-ch'), url = '';
+    if (k === 'email') { url = S.email ? 'mailto:' + S.email : ''; }
+    else { url = S[k] || ''; }
+    var sp = el.querySelector('span');
+    if (url) {
+      el.href = url; el.classList.remove('off');
+      if (k !== 'email') { el.target = '_blank'; el.rel = 'noopener noreferrer'; }
+      sp.textContent = k === 'email' ? S.email : 'باز کردن';
+    } else {
+      sp.textContent = 'به‌زودی';
+      el.addEventListener('click', function (e) { e.preventDefault(); });
+    }
+  });
   var form = document.getElementById('demo-form');
   if (form) {
     form.addEventListener('submit', function (e) {
