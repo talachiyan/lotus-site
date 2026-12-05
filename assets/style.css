@@ -21,10 +21,11 @@ nav.menu{display:flex;gap:26px;font-weight:500;font-size:15px}
 nav.menu a{padding:6px 2px;border-bottom:2px solid transparent}
 nav.menu a:hover{color:var(--blue2)}
 nav.menu a.on{color:var(--blue);border-bottom-color:var(--green);font-weight:700}
-.burger{display:none;background:none;border:0;cursor:pointer;width:44px;height:44px;border-radius:12px;color:var(--navy)}
-.burger span,.burger span::before,.burger span::after{display:block;width:22px;height:2px;background:currentColor;border-radius:2px;position:relative;margin:auto;content:""}
-.burger span::before{position:absolute;top:-7px;left:0}
-.burger span::after{position:absolute;top:7px;left:0}
+.burger{display:none;align-items:center;gap:10px;background:#fff;border:1.5px solid var(--line);cursor:pointer;height:42px;padding:0 14px;border-radius:999px;color:var(--navy);font-family:inherit;font-weight:700;font-size:14px}
+.burger .bars,.burger .bars::before,.burger .bars::after{display:block;width:18px;height:2px;background:currentColor;border-radius:2px;content:""}
+.burger .bars{position:relative}
+.burger .bars::before{position:absolute;top:-6px;left:0}
+.burger .bars::after{position:absolute;top:6px;left:0}
 
 /* buttons */
 .btn{display:inline-flex;align-items:center;gap:8px;border-radius:999px;padding:11px 26px;font-weight:700;font-size:15px;border:0;cursor:pointer;font-family:inherit;transition:transform .2s,box-shadow .2s}
@@ -163,7 +164,7 @@ footer p.about{font-size:14px;margin-top:12px;max-width:340px}
  nav.menu{display:none;position:absolute;top:76px;right:0;left:0;background:#fff;flex-direction:column;gap:0;padding:8px 24px 18px;box-shadow:0 14px 24px rgba(31,59,99,.12)}
  nav.menu.open{display:flex}
  nav.menu a{padding:12px 0;border-bottom:1px solid var(--line)}
- .burger{display:block}
+ .burger{display:flex}
  .nav .btn{padding:9px 18px;font-size:14px}
 }
 @media(max-width:600px){
@@ -244,4 +245,13 @@ p,.sub,.f span,.card p{text-wrap:pretty}
  footer p.about{font-size:13px;margin-top:8px}
  footer h4{margin-bottom:6px}
  footer ul{font-size:13.5px}
+}
+
+/* کارت‌های لینک در صفحه‌ی اصلی + لینک دمو داخل منوی موبایل */
+a.card.link{display:block;color:inherit;transition:transform .25s,box-shadow .25s}
+a.card.link:hover{transform:translateY(-4px);box-shadow:0 16px 36px rgba(31,59,99,.14)}
+.m-only{display:none}
+@media(max-width:600px){
+ .m-only{display:block;color:var(--blue);font-weight:700;border-bottom:0!important}
+ .burger{height:38px;padding:0 12px}
 }
