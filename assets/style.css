@@ -410,3 +410,67 @@ footer.bot{margin-top:40px}
  .grid4 .card h3{font-size:15px}
  .grid4 .card p{font-size:12.5px;line-height:1.7}
 }
+
+
+/* ================= نسخه‌ی ۴: سبک کارتی و نوار قرص‌شکل ================= */
+body{background:var(--bg) url(pattern.svg)}
+header.top{position:sticky;top:0;z-index:40;background:linear-gradient(var(--bg) 72%,rgba(243,246,251,0));box-shadow:none;padding:10px 0 12px}
+.hcard{background:#fff;border-radius:26px;box-shadow:0 12px 34px rgba(31,59,99,.12);padding:12px 14px 12px;border:1px solid #e8eef8}
+.hrow{display:flex;align-items:center;justify-content:space-between;gap:10px;margin-bottom:10px;overflow:hidden;max-height:70px;transition:max-height .3s,margin .3s,opacity .3s}
+header.top.compact .hrow{max-height:0;margin-bottom:0;opacity:0}
+.badge{background:var(--navy);color:#fff;border-radius:999px;padding:8px 18px;font-size:13px;font-weight:700;white-space:nowrap}
+.pills{display:flex;gap:4px;background:var(--bg);border-radius:999px;padding:6px;overflow-x:auto;scrollbar-width:none;-webkit-overflow-scrolling:touch}
+.pills::-webkit-scrollbar{display:none}
+.pills a{flex:none;padding:10px 18px;border-radius:999px;font-weight:700;font-size:15px;color:#4a5f82;white-space:nowrap;transition:background .2s,color .2s}
+.pills a:hover{background:#e3ebf8;color:var(--blue)}
+.pills a.on{background:var(--blue);color:#fff;box-shadow:0 6px 14px rgba(31,90,166,.3)}
+@media(min-width:760px){.pills{justify-content:center}}
+@media(max-width:600px){
+ .hcard{border-radius:22px;padding:10px 10px}
+ .brand img{width:38px;height:38px}
+ .badge{padding:7px 12px;font-size:12px}
+ .pills a{padding:9px 14px;font-size:14px}
+}
+
+/* هیرو و هیروی صفحه‌ها به‌صورت کارت گرد */
+.hero,.page-hero{width:calc(100% - 24px);max-width:1136px;margin:4px auto 0;border-radius:28px}
+.hero .wrap,.page-hero .wrap{max-width:none}
+.hero .deco,.page-hero .deco{opacity:.07}
+
+/* دکمه‌های شناور */
+.fab{position:fixed;bottom:18px;z-index:50;color:#fff;box-shadow:0 12px 28px rgba(0,0,0,.25);transition:transform .2s}
+.fab:hover{transform:translateY(-3px)}
+.fab-main{left:16px;display:inline-flex;align-items:center;gap:8px;background:var(--teal);border:3px solid #fff;border-radius:999px;padding:10px 20px;font-weight:800;font-size:15px}
+.fab-main .ico{font-size:20px}
+.fab-round{right:16px;width:56px;height:56px;border-radius:50%;background:var(--green);color:var(--navy);display:grid;place-items:center;font-size:26px;border:3px solid #fff}
+footer.bot{padding-bottom:96px;border-radius:30px 30px 0 0}
+
+/* کارت نرم دورِ اسلایدر محصولات */
+.soft{background:rgba(255,255,255,.7);border:1px solid #dfe9f7;border-radius:30px;padding:26px 6px 14px;box-shadow:0 10px 30px rgba(31,59,99,.06)}
+.soft .t{padding:0 10px}
+.soft .sub{padding:0 14px}
+.car-wrap{position:relative}
+.car-a{position:absolute;top:44%;z-index:6;width:42px;height:42px;border-radius:50%;border:0;background:var(--navy);color:#fff;display:grid;place-items:center;cursor:pointer;box-shadow:0 8px 18px rgba(31,59,99,.3);font-size:20px}
+.car-a:hover{background:var(--blue)}
+.car-a-r{right:10px}
+.car-a-l{left:10px}
+.car-dots{justify-content:center;margin-top:2px}
+.t span{color:var(--blue2)}
+
+/* کارت‌های سرمه‌ای قابل کشیدن */
+.hscroll{display:flex;gap:14px;overflow-x:auto;scroll-snap-type:x mandatory;padding:4px 2px 14px;scrollbar-width:none;-webkit-overflow-scrolling:touch}
+.hscroll::-webkit-scrollbar{display:none}
+.hscroll a.card.link{flex:1 0 280px;scroll-snap-align:center;background:linear-gradient(135deg,#1f3b63,#22487a);color:#fff;position:relative;overflow:hidden}
+.hscroll a.card.link::after{content:"";position:absolute;width:120px;height:120px;border-radius:50%;background:rgba(255,255,255,.06);bottom:-40px;left:-30px}
+.hscroll a.card.link .ci{background:rgba(255,255,255,.12);color:#fff}
+.hscroll a.card.link h3{color:#fff}
+.hscroll a.card.link p{color:#c9d6ee}
+.hscroll a.card.link .more{color:var(--green)}
+
+/* کارت کرم */
+.mode.cream{background:#fff5df;border:1px solid #f1deb0}
+
+@media(max-width:600px){
+ .pills{padding:5px;-webkit-mask-image:linear-gradient(90deg,transparent 0,#000 22px);mask-image:linear-gradient(90deg,transparent 0,#000 22px)}
+ .pills a{padding:8px 12px;font-size:13.5px}
+}
