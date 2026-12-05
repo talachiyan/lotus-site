@@ -331,3 +331,82 @@ footer.bot{padding:40px 0 22px}
 .slide .pic .tag{background:#fff}
 .slide .pic .on-tag{color:#1b8f4c}
 .slide .pic .soon{color:#6b7a95}
+
+
+/* ===== نسخه‌ی ۳ ===== */
+/* هدر: لوگو + دکمه‌ی منو؛ منو همیشه به‌صورت دکمه باز می‌شود */
+header.top .nav{position:relative}
+header.top .burger{display:flex;align-items:center;gap:10px;height:44px;padding:0 18px;background:#fff;border:1.5px solid var(--line);border-radius:999px;font-weight:700;font-size:15px;color:var(--navy);cursor:pointer;font-family:inherit;box-shadow:0 4px 12px rgba(31,59,99,.08)}
+header.top .burger:hover{border-color:var(--blue2);color:var(--blue)}
+header.top nav.menu{display:none;position:absolute;top:calc(100% + 6px);left:24px;right:auto;width:300px;max-width:calc(100vw - 36px);background:#fff;border-radius:20px;box-shadow:0 20px 50px rgba(31,59,99,.22);padding:10px;flex-direction:column;gap:4px;z-index:30}
+header.top nav.menu.open{display:flex}
+header.top nav.menu a{display:flex;align-items:center;gap:12px;padding:10px 12px;border-radius:14px;border-bottom:0;font-weight:600;font-size:15px}
+header.top nav.menu a:hover{background:var(--bg);color:var(--blue)}
+header.top nav.menu a.on{background:rgba(47,111,196,.1);color:var(--blue);font-weight:800}
+.mi{flex:none;width:38px;height:38px;border-radius:12px;background:var(--bg);color:var(--blue);display:grid;place-items:center;font-size:20px}
+nav.menu a.on .mi{background:var(--blue);color:#fff}
+@media(max-width:600px){header.top nav.menu{left:18px}}
+
+/* دکمه‌ی بازگشت در صفحه‌های داخلی */
+.back{display:inline-flex;align-items:center;gap:8px;background:rgba(255,255,255,.14);border:1.5px solid rgba(255,255,255,.4);color:#fff;border-radius:999px;padding:7px 18px;font-size:14px;font-weight:700;margin-bottom:14px;transition:.2s}
+.back:hover{background:#fff;color:var(--navy)}
+
+/* معرفی: خطوط پر و آخرین خط وسط */
+.hero p{text-align:justify;text-justify:inter-word;text-align-last:center}
+.rot{max-width:640px;margin:0 auto;min-height:3.4em;display:flex;align-items:center;justify-content:center;text-align:center!important;text-align-last:center;color:var(--green);font-weight:700;font-size:17px;transition:opacity .45s,transform .45s}
+.rot.swap{opacity:0;transform:translateY(8px)}
+.hero p.rot{margin-bottom:0}
+
+/* فاصله‌ها فشرده‌تر */
+section.s{padding:52px 0}
+section.s.tight{padding-top:0}
+.sub{margin-bottom:28px}
+.hero .wrap{padding-top:60px;padding-bottom:56px}
+.hero p{margin-bottom:20px}
+.carousel{height:316px}
+.carousel .card.slide{height:296px;top:6px}
+.slide .pic{height:142px}
+a.card.link{display:flex;gap:14px;align-items:flex-start;padding:18px}
+a.card.link .ci{margin:0;flex:none}
+a.card.link h3{font-size:17px;margin-bottom:2px}
+a.card.link .more{margin-top:8px}
+@media(max-width:600px){
+ section.s{padding:34px 0}
+ .hero .wrap{padding-top:34px;padding-bottom:34px}
+ .carousel{height:290px}
+ .carousel .card.slide{height:274px}
+ .rot{font-size:15px;min-height:3.6em}
+}
+
+/* فوتر: پیوندها به شکل دکمه‌های آیکون‌دار */
+.flinks a{display:inline-flex;align-items:center;gap:8px;border:1px solid rgba(255,255,255,.22);border-radius:999px;padding:6px 16px 6px 8px;font-size:14px;color:#dbe5f7}
+.flinks a:hover{background:rgba(255,255,255,.1);color:#fff}
+.flinks .mi{width:30px;height:30px;border-radius:50%;background:rgba(255,255,255,.12);color:#fff;font-size:16px}
+.flinks{gap:10px}
+.social{gap:22px;align-items:flex-start}
+.social a{width:auto;height:auto;border:0;border-radius:0;display:flex;flex-direction:column;align-items:center;gap:6px;font-size:inherit;background:none}
+.social a:hover{background:none}
+.social .sc{width:50px;height:50px;border-radius:50%;border:1.5px solid rgba(255,255,255,.4);display:grid;place-items:center;font-size:24px;color:#fff;transition:.25s}
+.social a:hover .sc{background:var(--green);color:var(--navy);border-color:var(--green)}
+.social .sl{font-size:12.5px;color:#c9d6ee}
+.social a.off{opacity:.5}
+.social a.off:hover .sc{background:none;color:#fff;border-color:rgba(255,255,255,.4)}
+@media(max-width:600px){.social{gap:14px}.social .sc{width:44px;height:44px;font-size:21px}.flinks a{font-size:13px}}
+
+/* صفحه‌ی راه‌های ارتباطی */
+.chgrid{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:14px;max-width:820px;margin:0 auto}
+a.channel{color:inherit;transition:transform .2s}
+a.channel:hover{transform:translateY(-3px)}
+a.channel.off{opacity:.6;cursor:default}
+a.channel.off:hover{transform:none}
+
+.lc{flex:1;min-width:0}
+footer.bot{margin-top:40px}
+@media(max-width:600px){footer.bot{margin-top:24px}}
+@media(max-width:600px){
+ .grid4{grid-template-columns:1fr 1fr;gap:10px}
+ .grid4 .card{padding:14px 12px}
+ .grid4 .card .ci{width:38px;height:38px;font-size:20px;margin-bottom:8px}
+ .grid4 .card h3{font-size:15px}
+ .grid4 .card p{font-size:12.5px;line-height:1.7}
+}

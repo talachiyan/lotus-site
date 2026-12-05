@@ -18,15 +18,14 @@
     <img src="assets/logo.svg" alt="" width="44" height="44">
     <div><b>LOTUS</b><small>Technology for your business</small></div>
   </a>
+  <button class="burger" type="button" aria-label="منو" aria-expanded="false" aria-controls="menu"><span class="bars"></span><b>منو</b></button>
   <nav class="menu" id="menu" aria-label="منوی اصلی">
-    <a href="index.html" class="on" aria-current="page">خانه</a>
-    <a href="apps.html">نرم‌افزارها</a>
-    <a href="about.html">درباره ما</a>
-    <a href="customization.html">پشتیبانی</a>
-    <a href="contact.html">راه‌های ارتباطی</a>
+    <a href="index.html" class="on" aria-current="page"><span class="mi"><svg class="ico" aria-hidden="true"><use href="assets/icons.svg#i-home"/></svg></span><span>خانه</span></a>
+    <a href="apps.html"><span class="mi"><svg class="ico" aria-hidden="true"><use href="assets/icons.svg#i-grid"/></svg></span><span>محصولات</span></a>
+    <a href="about.html"><span class="mi"><svg class="ico" aria-hidden="true"><use href="assets/icons.svg#i-users"/></svg></span><span>درباره ما</span></a>
+    <a href="customization.html"><span class="mi"><svg class="ico" aria-hidden="true"><use href="assets/icons.svg#i-headset"/></svg></span><span>پشتیبانی</span></a>
+    <a href="contact.html"><span class="mi"><svg class="ico" aria-hidden="true"><use href="assets/icons.svg#i-phone"/></svg></span><span>راه‌های ارتباطی</span></a>
   </nav>
-  <a class="btn btn-blue" href="contact.html">درخواست دمو</a>
-  <button class="burger" aria-label="باز کردن منو" aria-expanded="false" aria-controls="menu"><span class="bars"></span><b>منو</b></button>
 </div></header>
 
 <div class="hero">
@@ -35,14 +34,14 @@
   <div class="wrap">
     <h1>نرم‌افزار تخصصی برای <span class="hl">هر صنف</span>،<span class="l2"> با زبان و فرایند همان صنف</span></h1>
     <p>Lotus مجموعه‌ای از نرم‌افزارهای مدیریت کسب‌وکار است؛ کاملاً قابل شخصی‌سازی، با پشتیبانی شبانه‌روزی، آنلاین یا روی سرور خودتان.</p>
-    <div class="btns"><a class="btn btn-green" href="contact.html">درخواست دمو</a><a class="btn btn-line" href="#apps">دیدن نرم‌افزارها</a></div>
+    <p class="rot" id="rot" aria-live="polite"><span>هر محصول برای یک صنف؛ با زبان و فرایند همان صنف</span></p>
   </div>
 </div>
 
 <section class="s" id="apps"><div class="wrap">
-  <h2 class="t rv">نرم‌افزارهای Lotus</h2>
-  <p class="sub rv">هر نرم‌افزار برای یک صنف ساخته شده است</p>
-  <div class="carousel" id="car" aria-roledescription="اسلایدر" aria-label="نرم‌افزارهای Lotus">
+  <h2 class="t rv">محصولات Lotus</h2>
+  <p class="sub rv">هر محصول برای یک صنف ساخته شده است</p>
+  <div class="carousel" id="car" aria-roledescription="اسلایدر" aria-label="محصولات Lotus">
     <a class="card slide" href="vet-assist.html" tabindex="-1" aria-label="Vet Assist">
       <div class="pic pic-vet"><i class="b1"></i><i class="b2"></i><i class="b3"></i><div class="bigico"><svg class="ico" aria-hidden="true"><use href="assets/icons.svg#i-paw"/></svg></div><span class="tag on-tag">فعال</span></div>
       <div class="meta"><h3>Vet Assist</h3><p>مدیریت کلینیک و بیمارستان دامپزشکی</p><span class="more">اطلاعات بیشتر <svg class="ico" aria-hidden="true"><use href="assets/icons.svg#i-arrow"/></svg></span></div>
@@ -65,27 +64,32 @@
     <div class="dots" id="dots"></div>
     <button class="arrow" id="car-next" type="button" aria-label="بعدی"><svg class="ico" aria-hidden="true"><use href="assets/icons.svg#i-chev-l"/></svg></button>
   </div>
-  <p style="text-align:center;margin-top:26px"><a class="btn btn-ghost" href="apps.html">همه‌ی نرم‌افزارها</a></p>
 </div></section>
 
 <section class="s tight"><div class="wrap">
   <h2 class="t rv">بیشتر بدانید</h2>
   <p class="sub rv">هر موضوع صفحه‌ی خودش را دارد</p>
   <div class="grid3">
-    <a class="card link rv" href="customization.html"><div class="ci"><svg class="ico" aria-hidden="true"><use href="assets/icons.svg#i-gear"/></svg></div><h3 style="direction:rtl">شخصی‌سازی و پشتیبانی</h3><p>بخش‌ها، نقش‌ها، فرم‌ها، تعرفه‌ها و گزارش‌ها؛ با پشتیبانی شبانه‌روزی</p><span class="more">ادامه <svg class="ico" aria-hidden="true"><use href="assets/icons.svg#i-arrow"/></svg></span></a>
-    <a class="card link rv" href="deployment.html"><div class="ci"><svg class="ico" aria-hidden="true"><use href="assets/icons.svg#i-globe"/></svg></div><h3 style="direction:rtl">آنلاین یا سرور داخلی</h3><p>از هر دستگاه، یا نصب روی سرور محلی خود مجموعه</p><span class="more">ادامه <svg class="ico" aria-hidden="true"><use href="assets/icons.svg#i-arrow"/></svg></span></a>
-    <a class="card link rv" href="about.html"><div class="ci"><svg class="ico" aria-hidden="true"><use href="assets/icons.svg#i-users"/></svg></div><h3 style="direction:rtl">درباره‌ی تیم Lotus</h3><p>امنیت و ردیابی، و تیمی که نرم‌افزار را می‌سازد</p><span class="more">ادامه <svg class="ico" aria-hidden="true"><use href="assets/icons.svg#i-arrow"/></svg></span></a>
+    <a class="card link rv" href="customization.html"><div class="ci"><svg class="ico" aria-hidden="true"><use href="assets/icons.svg#i-gear"/></svg></div><div class="lc"><h3 style="direction:rtl">شخصی‌سازی و پشتیبانی</h3><p>بخش‌ها، نقش‌ها، فرم‌ها، تعرفه‌ها و گزارش‌ها؛ با پشتیبانی شبانه‌روزی</p><span class="more">ادامه <svg class="ico" aria-hidden="true"><use href="assets/icons.svg#i-arrow"/></svg></span></div></a>
+    <a class="card link rv" href="deployment.html"><div class="ci"><svg class="ico" aria-hidden="true"><use href="assets/icons.svg#i-globe"/></svg></div><div class="lc"><h3 style="direction:rtl">آنلاین یا سرور داخلی</h3><p>از هر دستگاه، یا نصب روی سرور محلی خود مجموعه</p><span class="more">ادامه <svg class="ico" aria-hidden="true"><use href="assets/icons.svg#i-arrow"/></svg></span></div></a>
+    <a class="card link rv" href="about.html"><div class="ci"><svg class="ico" aria-hidden="true"><use href="assets/icons.svg#i-users"/></svg></div><div class="lc"><h3 style="direction:rtl">درباره‌ی تیم Lotus</h3><p>امنیت و ردیابی، و تیمی که نرم‌افزار را می‌سازد</p><span class="more">ادامه <svg class="ico" aria-hidden="true"><use href="assets/icons.svg#i-arrow"/></svg></span></div></a>
   </div>
 </div></section>
 
 <footer class="bot"><div class="wrap foot">
   <a class="brand" href="index.html" aria-label="Lotus - صفحه اصلی"><img src="assets/logo.svg" alt="" width="44" height="44"><div><b>LOTUS</b><small>Technology for your business</small></div></a>
   <nav class="flinks" aria-label="پیوندهای پایین صفحه">
-    <a href="index.html">خانه</a><a href="apps.html">نرم‌افزارها</a><a href="about.html">درباره ما</a><a href="customization.html">پشتیبانی</a><a href="contact.html">راه‌های ارتباطی</a>
+    <a href="index.html"><span class="mi"><svg class="ico" aria-hidden="true"><use href="assets/icons.svg#i-home"/></svg></span><span>خانه</span></a>
+    <a href="apps.html"><span class="mi"><svg class="ico" aria-hidden="true"><use href="assets/icons.svg#i-grid"/></svg></span><span>محصولات</span></a>
+    <a href="about.html"><span class="mi"><svg class="ico" aria-hidden="true"><use href="assets/icons.svg#i-users"/></svg></span><span>درباره ما</span></a>
+    <a href="customization.html"><span class="mi"><svg class="ico" aria-hidden="true"><use href="assets/icons.svg#i-headset"/></svg></span><span>پشتیبانی</span></a>
+    <a href="contact.html"><span class="mi"><svg class="ico" aria-hidden="true"><use href="assets/icons.svg#i-phone"/></svg></span><span>راه‌های ارتباطی</span></a>
   </nav>
   <div class="social" aria-label="شبکه‌های اجتماعی">
-    <a id="soc-instagram" href="#" aria-label="اینستاگرام" title="اینستاگرام"><svg class="ico" aria-hidden="true"><use href="assets/icons.svg#i-instagram"/></svg></a>
-    <a id="soc-telegram" href="#" aria-label="تلگرام" title="تلگرام"><svg class="ico" aria-hidden="true"><use href="assets/icons.svg#i-telegram"/></svg></a>
+    <a id="soc-instagram" href="#" aria-label="اینستاگرام"><span class="sc"><svg class="ico" aria-hidden="true"><use href="assets/icons.svg#i-instagram"/></svg></span><span class="sl">اینستاگرام</span></a>
+    <a id="soc-whatsapp" href="#" aria-label="واتساپ"><span class="sc"><svg class="ico" aria-hidden="true"><use href="assets/icons.svg#i-whatsapp"/></svg></span><span class="sl">واتساپ</span></a>
+    <a id="soc-bale" href="#" aria-label="بله"><span class="sc"><svg class="ico" aria-hidden="true"><use href="assets/icons.svg#i-bale"/></svg></span><span class="sl">بله</span></a>
+    <a id="soc-telegram" href="#" aria-label="تلگرام"><span class="sc"><svg class="ico" aria-hidden="true"><use href="assets/icons.svg#i-telegram"/></svg></span><span class="sl">تلگرام</span></a>
   </div>
   <div class="copy">© Lotus — همه‌ی حقوق محفوظ است</div>
 </div></footer>
