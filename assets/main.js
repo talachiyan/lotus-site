@@ -1,12 +1,24 @@
 (function () {
-  /* منوی موبایل */
+  /* منو: با کلیک هر جای صفحه یا زدن Esc بسته می‌شود */
   var burger = document.querySelector('.burger');
-  var menu = document.querySelector('nav.menu');
+  var menu = document.getElementById('menu');
+  function closeMenu() {
+    if (!menu) return;
+    menu.classList.remove('open');
+    if (burger) burger.setAttribute('aria-expanded', 'false');
+  }
   if (burger && menu) {
-    burger.addEventListener('click', function () {
+    burger.addEventListener('click', function (e) {
+      e.stopPropagation();
       var open = menu.classList.toggle('open');
       burger.setAttribute('aria-expanded', open ? 'true' : 'false');
     });
+    document.addEventListener('click', function (e) {
+      if (menu.classList.contains('open') && !menu.contains(e.target)) closeMenu();
+    });
+    document.addEventListener('keydown', function (e) { if (e.key === 'Escape') closeMenu(); });
+    window.addEventListener('scroll', closeMenu, { passive: true });
+    window.addEventListener('resize', closeMenu);
   }
 
   /* ظاهر شدن نرم بخش‌ها */
@@ -20,52 +32,94 @@
     items.forEach(function (el) { el.classList.add('in'); });
   }
 
-  /* اسلایدر نرم‌افزارها: به سمت راست می‌رود، کارت وسط واضح و بقیه بلور */
+  var reduce = window.matchMedia && window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+
+  /* کشیدن انگشت روی یک عنصر: dir = +1 یا -1 */
+  function swipe(el, cb) {
+    var x0 = null;
+    el.addEventListener('touchstart', function (e) { x0 = e.touches[0].clientX; }, { passive: true });
+    el.addEventListener('touchend', function (e) {
+      if (x0 === null) return;
+      var dx = e.changedTouches[0].clientX - x0; x0 = null;
+      if (Math.abs(dx) > 40) cb(dx > 0 ? 1 : -1);
+    }, { passive: true });
+  }
+
+  /* اسلایدر نرم‌افزارها: به سمت راست می‌رود؛ کارت وسط واضح، کناری‌ها بلور */
   var car = document.getElementById('car');
   if (car) {
     var cards = Array.prototype.slice.call(car.querySelectorAll('.card'));
     var n = cards.length, a = 0, prev = [], timer = null;
     var dotsBox = document.getElementById('dots');
-    var reduce = window.matchMedia && window.matchMedia('(prefers-reduced-motion: reduce)').matches;
-
     cards.forEach(function (_, i) {
       var b = document.createElement('button');
-      b.type = 'button';
-      b.setAttribute('aria-label', 'نرم‌افزار ' + (i + 1));
+      b.type = 'button'; b.setAttribute('aria-label', 'نرم‌افزار ' + (i + 1));
       b.addEventListener('click', function () { go(i); restart(); });
       dotsBox.appendChild(b);
     });
-
-    function stepPx() { return cards[0].offsetWidth + 30; }
-
+    function stepPx() { return cards[0].offsetWidth * 0.95; }
     function go(k) {
       a = ((k % n) + n) % n;
       var step = stepPx();
       cards.forEach(function (c, i) {
-        var off = ((i - a + 2) % n + n) % n - 2;      /* -2..1 */
+        var off = ((i - a + 2) % n + n) % n - 2;          /* -2..1 ؛ مثبت = سمت چپ */
         var wrapped = prev[i] !== undefined && Math.abs(off - prev[i]) > 2;
+        var far = Math.abs(off) >= 2;
         c.classList.toggle('far', wrapped);
-        c.style.transform = 'translateX(calc(-50% + ' + (-off * step) + 'px)) scale(' + (off === 0 ? 1 : 0.86) + ')';
-        c.style.filter = off === 0 ? 'none' : 'blur(4px)';
-        c.style.opacity = off === 0 ? 1 : 0.6;
-        c.style.zIndex = off === 0 ? 2 : 1;
+        c.style.transform = 'translateX(calc(-50% + ' + (-off * step) + 'px)) scale(' + (off === 0 ? 1 : 0.84) + ')';
+        c.style.filter = off === 0 ? 'none' : 'blur(5px)';
+        c.style.opacity = off === 0 ? 1 : (far ? 0 : 0.75);
+        c.style.zIndex = off === 0 ? 3 : 1;
+        c.style.pointerEvents = off === 0 ? 'auto' : 'none';
         c.setAttribute('aria-hidden', off === 0 ? 'false' : 'true');
+        c.tabIndex = off === 0 ? 0 : -1;
         if (wrapped) requestAnimationFrame(function () { requestAnimationFrame(function () { c.classList.remove('far'); }); });
         prev[i] = off;
       });
       Array.prototype.forEach.call(dotsBox.children, function (d, i) { d.classList.toggle('on', i === a); });
     }
-    function restart() { stop(); if (!reduce) timer = setInterval(function () { go(a + 1); }, 3200); }
     function stop() { if (timer) { clearInterval(timer); timer = null; } }
-
-    var next = document.getElementById('car-next'), back = document.getElementById('car-prev');
-    if (next) next.addEventListener('click', function () { go(a + 1); restart(); });
-    if (back) back.addEventListener('click', function () { go(a - 1); restart(); });
+    function restart() { stop(); if (!reduce) timer = setInterval(function () { go(a + 1); }, 3200); }
+    var nx = document.getElementById('car-next'), pv = document.getElementById('car-prev');
+    if (nx) nx.addEventListener('click', function () { go(a + 1); restart(); });
+    if (pv) pv.addEventListener('click', function () { go(a - 1); restart(); });
+    swipe(car, function (d) { go(a + d); restart(); });        /* کشیدن به راست = حرکت کارت‌ها به راست */
     car.addEventListener('mouseenter', stop);
     car.addEventListener('mouseleave', restart);
     window.addEventListener('resize', function () { prev = []; go(a); });
     go(0); restart();
   }
+
+  /* اسلایدر عکس‌های Vet Assist */
+  var vs = document.getElementById('vs');
+  if (vs) {
+    var sl = Array.prototype.slice.call(vs.querySelectorAll('.vslide')), vi = 0;
+    var vdots = document.getElementById('vs-dots');
+    sl.forEach(function (_, i) {
+      var b = document.createElement('button');
+      b.type = 'button'; b.setAttribute('aria-label', 'تصویر ' + (i + 1));
+      b.addEventListener('click', function () { show(i); });
+      vdots.appendChild(b);
+    });
+    function show(k) {
+      vi = ((k % sl.length) + sl.length) % sl.length;
+      sl.forEach(function (s, i) { s.classList.toggle('on', i === vi); });
+      Array.prototype.forEach.call(vdots.children, function (d, i) { d.classList.toggle('on', i === vi); });
+    }
+    document.getElementById('vs-next').addEventListener('click', function () { show(vi + 1); });
+    document.getElementById('vs-prev').addEventListener('click', function () { show(vi - 1); });
+    swipe(vs.querySelector('.vstage'), function (d) { show(vi - d); });
+    show(0);
+  }
+
+  /* شبکه‌های اجتماعی پایین صفحه */
+  var S = window.LOTUS_SOCIAL || {};
+  ['instagram', 'telegram'].forEach(function (k) {
+    var el = document.getElementById('soc-' + k);
+    if (!el) return;
+    if (S[k]) { el.href = S[k]; el.target = '_blank'; el.rel = 'noopener noreferrer'; }
+    else { el.classList.add('off'); el.setAttribute('aria-disabled', 'true'); el.addEventListener('click', function (e) { e.preventDefault(); }); }
+  });
 
   /* صفحه‌ی تماس */
   var C = window.LOTUS_CONTACT || {};

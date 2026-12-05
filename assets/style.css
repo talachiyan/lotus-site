@@ -255,3 +255,79 @@ a.card.link:hover{transform:translateY(-4px);box-shadow:0 16px 36px rgba(31,59,9
  .m-only{display:block;color:var(--blue);font-weight:700;border-bottom:0!important}
  .burger{height:38px;padding:0 12px}
 }
+
+/* ===== نسخه‌ی ۲: تیتر وسط‌چین، متن‌ها دوطرف‌تراز، فوتر وسط‌چین، اسلایدرها ===== */
+.hero .wrap{display:block;text-align:center;padding-top:76px;padding-bottom:80px}
+.hero h1{font-size:44px;line-height:1.6;margin-bottom:18px}
+.hero p{max-width:640px;margin:0 auto 30px}
+.hero .btns{justify-content:center}
+.page-hero .wrap{text-align:center}
+.page-hero p{margin:0 auto}
+.sub,.cta p,.page-hero p{text-align:center}
+.hero p,.split p,.card p,.mode p,.f span,.checks li span,.form .note{text-align:justify;text-justify:inter-word}
+
+/* اسلایدر نرم‌افزارها: تصویر + نام */
+.carousel{height:364px}
+.carousel .card.slide{display:block;width:300px;height:322px;top:12px;padding:12px;text-align:center;color:inherit}
+.slide .pic{position:relative;height:160px;border-radius:16px;overflow:hidden;display:grid;place-items:center}
+.pic-vet{background:linear-gradient(135deg,#1f5aa6,#2f6fc4)}
+.pic-lab{background:linear-gradient(135deg,#2f9e8f,#35c9a0)}
+.pic-food{background:linear-gradient(135deg,#1f3b63,#2f6fc4)}
+.pic-gym{background:linear-gradient(135deg,#2f6fc4,#2f9e8f)}
+.pic i{position:absolute;background:rgba(255,255,255,.14);border-radius:50%}
+.pic .b1{width:130px;height:130px;top:-44px;right:-34px}
+.pic .b2{width:84px;height:84px;bottom:-28px;left:22px}
+.pic .b3{width:46px;height:46px;top:22px;left:44px;opacity:.7}
+.bigico{position:relative;width:80px;height:80px;border-radius:22px;background:#fff;color:var(--blue);display:grid;place-items:center;font-size:44px;box-shadow:0 14px 30px rgba(0,0,0,.25)}
+.slide .tag{top:12px;left:12px}
+.slide .meta{padding:14px 6px 0}
+.slide .meta h3{font-size:21px;margin-bottom:4px;text-align:center}
+.slide .meta p{text-align:center;font-size:13.5px}
+.slide .more{margin-top:8px}
+
+/* اسلایدر تصاویر Vet Assist */
+.vs{max-width:900px;margin:0 auto}
+.vs .shot{box-shadow:0 20px 50px rgba(31,59,99,.2)}
+.vstage{position:relative;aspect-ratio:1200/750;border-radius:12px;overflow:hidden;background:var(--bg);touch-action:pan-y}
+.vslide{position:absolute;inset:0;margin:0;opacity:0;transform:scale(1.02);transition:opacity .5s,transform .5s;pointer-events:none}
+.vslide.on{opacity:1;transform:none;pointer-events:auto}
+.vslide img{width:100%;height:100%;object-fit:cover;display:block}
+.vslide figcaption{position:absolute;right:0;left:0;bottom:0;background:linear-gradient(transparent,rgba(31,59,99,.9));color:#fff;padding:36px 22px 14px;display:flex;flex-direction:column}
+.vslide figcaption span{font-size:13px;opacity:.9}
+.vs .car-ctrl{margin-top:16px}
+
+/* فوتر وسط‌چین */
+footer.bot{padding:40px 0 22px}
+.foot{display:flex;flex-direction:column;align-items:center;gap:22px;text-align:center}
+.foot .brand{justify-content:center}
+.foot .brand small{text-align:center}
+.flinks{display:flex;flex-wrap:wrap;justify-content:center;gap:10px 30px;font-size:15px}
+.flinks a:hover{color:#fff}
+.social{display:flex;gap:14px}
+.social a{width:46px;height:46px;border-radius:50%;border:1.5px solid rgba(255,255,255,.35);display:grid;place-items:center;font-size:22px;color:#fff;transition:.25s}
+.social a:hover{background:var(--green);color:var(--navy);border-color:var(--green)}
+.social a.off{opacity:.4;cursor:default}
+.social a.off:hover{background:none;color:#fff;border-color:rgba(255,255,255,.35)}
+.foot .copy{width:100%;border-top:1px solid rgba(255,255,255,.12);padding-top:16px;margin-top:2px}
+
+@media(max-width:600px){
+ .hero .wrap{padding-top:40px;padding-bottom:44px}
+ .hero h1{font-size:25px;margin-bottom:12px}
+ .hero h1 .l2{display:block}
+ .carousel{height:318px}
+ .carousel .card.slide{width:236px;height:282px;padding:10px;top:8px}
+ .slide .pic{height:128px;border-radius:14px}
+ .bigico{width:64px;height:64px;font-size:34px;border-radius:18px}
+ .slide .meta{padding-top:10px}
+ .slide .meta h3{font-size:18px}
+ .vslide figcaption{padding:26px 14px 10px}
+ .vslide figcaption span{display:none}
+ .vs .shot{padding:8px;border-radius:16px}
+ .flinks{gap:8px 20px;font-size:14px}
+ .social a{width:42px;height:42px}
+}
+
+.hero h1 .l2{color:#fff}
+.slide .pic .tag{background:#fff}
+.slide .pic .on-tag{color:#1b8f4c}
+.slide .pic .soon{color:#6b7a95}

@@ -9,3 +9,11 @@ window.LOTUS_CONTACT = {
   telegram: "",
   email: ""
 };
+
+/* شبکه‌های اجتماعی پایین سایت: آدرس کامل صفحه را بنویسید.
+   مثال: instagram: "https://instagram.com/lotus_assist"
+   تا وقتی خالی باشند، آیکون‌ها کم‌رنگ و غیرفعال نمایش داده می‌شوند. */
+window.LOTUS_SOCIAL = {
+  instagram: "",
+  telegram: ""
+};
