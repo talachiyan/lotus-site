@@ -565,3 +565,7 @@ footer.bot .brand img{height:34px!important}
 footer.bot .brand b i{color:#b99aff}
 footer.bot .brand small{color:#b8c6e4}
 footer.bot .brand img{background:#fff;border-radius:14px;padding:4px 8px;box-sizing:content-box}
+
+/* ===== رنگ هیرو از لوگو ===== */
+.hero,.page-hero{background:linear-gradient(135deg,#161447 0%,#2d2480 55%,#5b2fa6 100%);border:1px solid rgba(255,255,255,.1)}
+.hero p,.page-hero p{color:#e4dcfb}
