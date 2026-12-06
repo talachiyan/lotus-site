@@ -495,3 +495,46 @@ footer.bot{padding-bottom:96px;border-radius:30px 30px 0 0}
  .page-hero p{font-size:13.5px}
  .back{padding:5px 14px;font-size:13px;margin-bottom:8px}
 }
+
+/* ===== v5: جمع‌وجورتر، بدون دکمه‌های شناور، خط چرخان جدا ===== */
+.fab{display:none!important}
+.hcard{padding:8px 10px}
+.hrow{margin-bottom:6px;max-height:52px}
+.brand img{width:32px;height:32px}
+.brand b{font-size:17px}
+.brand small{font-size:11px}
+.badge{padding:5px 12px;font-size:12px}
+.pills{padding:4px}
+.pills a{padding:8px 14px;font-size:14px}
+.hero .wrap{padding-top:26px;padding-bottom:24px}
+.hero h1{font-size:28px}
+.hero p{font-size:14.5px;margin-bottom:0}
+.rotbar{margin-top:12px}
+.rotbar .rot{background:#fff;border:1px solid #e3ebf8;border-radius:999px;box-shadow:0 6px 18px rgba(31,59,99,.08);padding:9px 18px;min-height:0;color:var(--navy);font-size:14px;max-width:640px}
+.rotbar .rot span{display:block}
+.rotbar .rot span::before{margin-left:8px}
+footer.bot{padding:22px 0 14px;margin-top:28px}
+footer.bot .brand img{width:30px;height:30px}
+.flinks{gap:6px;margin:10px 0}
+.flinks a{padding:4px 12px 4px 6px;font-size:12.5px;gap:6px}
+.flinks .mi{width:22px;height:22px;font-size:13px}
+.social{gap:12px;margin:8px 0}
+.social .sc{width:38px;height:38px;font-size:19px}
+.social .sl{font-size:11px}
+footer.bot .copy,footer.bot small{font-size:12px}
+@media(max-width:600px){
+ .hrow .badge{display:none}
+ .hrow{max-height:44px}
+ .hero .wrap{padding-top:16px;padding-bottom:14px}
+ .hero h1{font-size:19px;line-height:1.5;margin-bottom:6px}
+ .hero p{font-size:12.8px;line-height:1.8}
+ .rotbar{margin-top:10px}
+ .rotbar .rot{font-size:12.5px;padding:8px 14px}
+ .page-hero .wrap{padding-top:14px;padding-bottom:14px}
+ footer.bot{padding:18px 0 10px}
+ .social{gap:8px}
+ .social .sc{width:34px;height:34px;font-size:17px}
+}
+footer.bot .foot{gap:8px!important;padding-top:0!important;padding-bottom:0!important}
+footer.bot .flinks,footer.bot .social{margin:0!important}
+footer.bot .copy{margin-top:2px;padding-top:8px}
