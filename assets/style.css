@@ -577,3 +577,9 @@ footer.bot .brand img{background:none;padding:0;border-radius:0;height:32px!impo
 .logobox img{max-width:360px;width:100%;height:auto;margin:0 auto}
 .logobox p{margin:8px auto 0;max-width:520px;font-size:14px;color:#4f4a7e;line-height:1.9}
 footer.bot .foot{gap:12px!important}
+
+/* ===== نوار منو: همهٔ گزینه‌ها در یک نگاه، بدون کشیدن ===== */
+.pills{overflow:visible!important;-webkit-mask-image:none!important;mask-image:none!important;justify-content:space-between;gap:2px}
+.pills a{flex:1 1 auto;text-align:center;padding:9px 6px!important;font-size:13.5px!important}
+@media(min-width:760px){.pills{justify-content:center;gap:6px}.pills a{flex:0 0 auto;padding:9px 20px!important;font-size:15px!important}}
+@media(max-width:360px){.pills a{font-size:12.5px!important;padding:8px 4px!important}}
