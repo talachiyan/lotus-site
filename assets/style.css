@@ -630,3 +630,4 @@ header.top .brand{justify-content:center;gap:10px}
 header.top .brand div{text-align:center}
 header.top .brand small{text-align:center}
 header.top .badge{display:none}
+.brand{direction:ltr}
