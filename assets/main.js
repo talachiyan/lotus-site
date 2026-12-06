@@ -225,3 +225,22 @@
     var y = window.scrollY; box.classList.toggle('mini', y > 60 && y >= last - 2 || y > 200); if (y > 60) setOpen(false); last = y;
   }, { passive: true });
 })();
+
+/* بزرگ‌نمایی عکس‌های نگاهی به برنامه */
+(function () {
+  var imgs = document.querySelectorAll('.vslide img'); if (!imgs.length) return;
+  var box = document.createElement('div'); box.className = 'lb'; box.hidden = true;
+  box.innerHTML = '<button type="button" class="lb-x" aria-label="بستن">✕</button><img alt=""><p></p>';
+  document.body.appendChild(box);
+  var big = box.querySelector('img'), cap = box.querySelector('p');
+  function close() { box.hidden = true; document.documentElement.classList.remove('lb-on'); }
+  imgs.forEach(function (im) {
+    im.addEventListener('click', function () {
+      big.src = im.currentSrc || im.src; big.alt = im.alt;
+      var f = im.closest('figure'); cap.textContent = f ? (f.getAttribute('data-cap') || '') : '';
+      box.hidden = false; document.documentElement.classList.add('lb-on');
+    });
+  });
+  box.addEventListener('click', close);
+  document.addEventListener('keydown', function (e) { if (e.key === 'Escape') close(); });
+})();
