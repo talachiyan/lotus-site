@@ -576,3 +576,4 @@ footer.bot .brand img{background:none;padding:0;border-radius:0;height:32px!impo
 .logobox{background:#fff;border:1px solid #e9e2f7;border-radius:26px;box-shadow:0 12px 34px rgba(60,40,120,.08);padding:18px 18px 22px;text-align:center}
 .logobox img{max-width:360px;width:100%;height:auto;margin:0 auto}
 .logobox p{margin:8px auto 0;max-width:520px;font-size:14px;color:#4f4a7e;line-height:1.9}
+footer.bot .foot{gap:12px!important}
