@@ -556,3 +556,12 @@ footer.bot .copy{margin-top:2px;padding-top:8px}
 .adv-panel a .ico{font-size:20px;color:var(--teal)}
 .adv-panel a.off{opacity:.55}
 footer.bot{padding-bottom:70px}
+
+/* ===== لوگوی جدید Lotus Assist ===== */
+.brand img{width:auto!important;height:38px!important}
+.brand b{letter-spacing:.3px;font-style:normal}
+.brand b i{font-style:normal;color:#5b2fa6}
+footer.bot .brand img{height:34px!important}
+footer.bot .brand b i{color:#b99aff}
+footer.bot .brand small{color:#b8c6e4}
+footer.bot .brand img{background:#fff;border-radius:14px;padding:4px 8px;box-sizing:content-box}
