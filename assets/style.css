@@ -623,3 +623,10 @@ footer.bot .social{width:min(100%,230px);gap:0!important}
 footer.bot .social .sl{display:none}
 footer.bot .social .sc{width:34px;height:34px;font-size:17px;border-width:1px}
 footer.bot .foot>.copy{border-top:0!important;padding-top:0;font-size:11px;opacity:.75;width:auto}
+
+/* ===== لوگوی هدر وسط‌چین ===== */
+header.top .hrow{justify-content:center}
+header.top .brand{justify-content:center;gap:10px}
+header.top .brand div{text-align:center}
+header.top .brand small{text-align:center}
+header.top .badge{display:none}
