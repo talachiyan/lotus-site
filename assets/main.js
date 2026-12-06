@@ -209,3 +209,19 @@
     });
   }
 })();
+
+/* مشاوره: دکمهٔ شناور جمع‌شونده */
+(function () {
+  var box = document.getElementById('adv'); if (!box) return;
+  var btn = document.getElementById('adv-btn'), panel = document.getElementById('adv-panel'), wa = document.getElementById('adv-wa');
+  var C = window.LOTUS_CONTACT || {};
+  if (C.whatsapp) { wa.href = 'https://wa.me/' + C.whatsapp.replace(/\D/g, ''); wa.target = '_blank'; wa.rel = 'noopener'; }
+  else { wa.querySelector('span').textContent = 'واتساپ (به‌زودی)'; wa.classList.add('off'); wa.addEventListener('click', function (e) { e.preventDefault(); }); }
+  function setOpen(o) { panel.hidden = !o; btn.setAttribute('aria-expanded', o ? 'true' : 'false'); box.classList.toggle('open', o); }
+  btn.addEventListener('click', function () { setOpen(panel.hidden); });
+  document.addEventListener('click', function (e) { if (!box.contains(e.target)) setOpen(false); });
+  var last = window.scrollY;
+  window.addEventListener('scroll', function () {
+    var y = window.scrollY; box.classList.toggle('mini', y > 60 && y >= last - 2 || y > 200); if (y > 60) setOpen(false); last = y;
+  }, { passive: true });
+})();

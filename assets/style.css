@@ -538,3 +538,21 @@ footer.bot .copy,footer.bot small{font-size:12px}
 footer.bot .foot{gap:8px!important;padding-top:0!important;padding-bottom:0!important}
 footer.bot .flinks,footer.bot .social{margin:0!important}
 footer.bot .copy{margin-top:2px;padding-top:8px}
+
+/* ===== مشاوره: دکمهٔ شناور جمع‌شونده (پایین چپ) ===== */
+.fab{display:none!important}
+.adv{position:fixed;left:16px;bottom:16px;z-index:60;display:flex;flex-direction:column;align-items:flex-start;gap:10px}
+.adv-btn{display:inline-flex;align-items:center;gap:8px;height:52px;padding:0 20px 0 16px;border-radius:999px;background:var(--green);color:var(--navy);border:3px solid #fff;font:inherit;font-weight:800;font-size:15px;cursor:pointer;box-shadow:0 12px 28px rgba(0,0,0,.25);transition:padding .25s,gap .25s}
+.adv-btn .ico{font-size:24px}
+.adv-t{max-width:80px;overflow:hidden;white-space:nowrap;transition:max-width .25s,opacity .25s}
+.adv.mini .adv-btn{padding:0 12px;gap:0}
+.adv.mini .adv-t{max-width:0;opacity:0}
+.adv.open .adv-btn{padding:0 20px 0 16px;gap:8px}
+.adv.open .adv-t{max-width:80px;opacity:1}
+.adv-panel{background:#fff;border-radius:20px;padding:8px;box-shadow:0 14px 34px rgba(31,59,99,.25);border:1px solid #e3ebf8;display:flex;flex-direction:column;gap:2px;min-width:200px}
+.adv-panel[hidden]{display:none}
+.adv-panel a{display:flex;align-items:center;gap:10px;padding:11px 14px;border-radius:14px;font-weight:700;font-size:14.5px;color:var(--navy)}
+.adv-panel a:hover{background:#eef3fb}
+.adv-panel a .ico{font-size:20px;color:var(--teal)}
+.adv-panel a.off{opacity:.55}
+footer.bot{padding-bottom:70px}
