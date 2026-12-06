@@ -569,3 +569,10 @@ footer.bot .brand img{background:#fff;border-radius:14px;padding:4px 8px;box-siz
 /* ===== رنگ هیرو از لوگو ===== */
 .hero,.page-hero{background:linear-gradient(135deg,#161447 0%,#2d2480 55%,#5b2fa6 100%);border:1px solid rgba(255,255,255,.1)}
 .hero p,.page-hero p{color:#e4dcfb}
+
+/* ===== نشان ساده در هدر/فوتر، نشان کامل در درباره ما ===== */
+.brand img{height:34px!important;width:auto!important}
+footer.bot .brand img{background:none;padding:0;border-radius:0;height:32px!important}
+.logobox{background:#fff;border:1px solid #e3ebf8;border-radius:26px;box-shadow:0 12px 34px rgba(31,59,99,.08);padding:18px 18px 22px;text-align:center}
+.logobox img{max-width:360px;width:100%;height:auto;margin:0 auto}
+.logobox p{margin:8px auto 0;max-width:520px;font-size:14px;color:#4a5f82;line-height:1.9}
