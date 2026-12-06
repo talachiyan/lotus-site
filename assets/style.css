@@ -1,5 +1,5 @@
 @font-face{font-family:Vazirmatn;src:url(fonts/Vazirmatn.woff2) format("woff2");font-weight:100 900;font-display:swap}
-:root{--navy:#1f3b63;--blue:#1f5aa6;--blue2:#2f6fc4;--bg:#f3f6fb;--green:#35e07a;--teal:#2f9e8f;--muted:#5d7092;--line:#dfe7f3}
+:root{--navy:#1c1a52;--blue:#5b2fa6;--blue2:#7a47d1;--bg:#f6f3fc;--green:#35e07a;--teal:#2f9e8f;--muted:#5d5a88;--line:#e4dcf3}
 *{box-sizing:border-box;margin:0;padding:0}
 html{scroll-behavior:smooth}
 body{font-family:Vazirmatn,Tahoma,sans-serif;background:var(--bg);color:var(--navy);line-height:1.9;overflow-x:hidden}
@@ -11,7 +11,7 @@ img{max-width:100%;display:block}
 :focus-visible{outline:3px solid var(--blue2);outline-offset:3px;border-radius:8px}
 
 /* header */
-header.top{background:#fff;box-shadow:0 2px 14px rgba(31,59,99,.08);position:sticky;top:0;z-index:20}
+header.top{background:#fff;box-shadow:0 2px 14px rgba(60,40,120,.08);position:sticky;top:0;z-index:20}
 .nav{display:flex;align-items:center;justify-content:space-between;height:76px;gap:16px}
 .brand{display:flex;align-items:center;gap:10px}
 .brand img{width:44px;height:44px}
@@ -30,13 +30,13 @@ nav.menu a.on{color:var(--blue);border-bottom-color:var(--green);font-weight:700
 /* buttons */
 .btn{display:inline-flex;align-items:center;gap:8px;border-radius:999px;padding:11px 26px;font-weight:700;font-size:15px;border:0;cursor:pointer;font-family:inherit;transition:transform .2s,box-shadow .2s}
 .btn:hover{transform:translateY(-2px)}
-.btn-blue{background:var(--blue);color:#fff;box-shadow:0 6px 16px rgba(31,90,166,.3)}
+.btn-blue{background:var(--blue);color:#fff;box-shadow:0 6px 16px rgba(91,47,166,.3)}
 .btn-green{background:var(--green);color:var(--navy);box-shadow:0 8px 20px rgba(53,224,122,.35)}
 .btn-line{border:2px solid rgba(255,255,255,.7);color:#fff;background:transparent}
 .btn-ghost{border:2px solid var(--blue);color:var(--blue);background:transparent}
 
 /* hero */
-.hero{background:linear-gradient(135deg,#1f3b63,#1f5aa6);color:#fff;position:relative;overflow:hidden}
+.hero{background:linear-gradient(135deg,#1c1a52,#5b2fa6);color:#fff;position:relative;overflow:hidden}
 .hero .wrap{display:grid;grid-template-columns:1.1fr 1fr;gap:40px;align-items:center;padding-top:80px;padding-bottom:90px;position:relative;z-index:1}
 .hero h1{font-size:42px;line-height:1.6;font-weight:800;margin-bottom:16px}
 .hero h1 span{color:var(--green)}
@@ -44,7 +44,7 @@ nav.menu a.on{color:var(--blue);border-bottom-color:var(--green);font-weight:700
 .hero .btns{display:flex;gap:14px;flex-wrap:wrap}
 .deco{position:absolute;color:#fff;opacity:.06;pointer-events:none}
 .deco svg{width:100%;height:100%}
-.page-hero{background:linear-gradient(135deg,#1f3b63,#1f5aa6);color:#fff;position:relative;overflow:hidden}
+.page-hero{background:linear-gradient(135deg,#1c1a52,#5b2fa6);color:#fff;position:relative;overflow:hidden}
 .page-hero .wrap{padding-top:64px;padding-bottom:64px;position:relative;z-index:1}
 .page-hero h1{font-size:34px;font-weight:800;margin-bottom:8px}
 .page-hero p{opacity:.9;max-width:640px;font-size:16px}
@@ -55,13 +55,13 @@ nav.menu a.on{color:var(--blue);border-bottom-color:var(--green);font-weight:700
 .shot{background:#fff;border-radius:22px;box-shadow:0 30px 60px rgba(0,0,0,.3);padding:14px}
 .shot.tilt{transform:rotate(-2deg)}
 .shot .bar{display:flex;gap:6px;margin-bottom:10px}
-.shot .bar i{width:10px;height:10px;border-radius:50%;background:#d5deec}
+.shot .bar i{width:10px;height:10px;border-radius:50%;background:#d9cfee}
 .shot .screen{background:var(--bg);border-radius:14px;height:270px;display:grid;grid-template-columns:70px 1fr;gap:10px;padding:10px}
 .shot .side{background:var(--navy);border-radius:10px}
 .shot .main{display:grid;grid-template-columns:1fr 1fr;grid-template-rows:60px 1fr;gap:10px}
-.shot .main div{background:#fff;border-radius:10px;box-shadow:0 2px 8px rgba(31,59,99,.08)}
+.shot .main div{background:#fff;border-radius:10px;box-shadow:0 2px 8px rgba(60,40,120,.08)}
 .shot .main .wide{grid-column:span 2}
-.shot .cap{text-align:center;font-size:12px;color:#7a8aa5;margin-top:8px}
+.shot .cap{text-align:center;font-size:12px;color:#8280a6;margin-top:8px}
 
 /* sections */
 section.s{padding:80px 0}
@@ -74,21 +74,21 @@ h2.t{font-size:30px;text-align:center;margin-bottom:10px;line-height:1.6}
 .carousel .card{position:absolute;top:20px;left:50%;width:300px;height:270px;direction:rtl;transition:transform .8s cubic-bezier(.4,.1,.2,1),filter .8s,opacity .8s;will-change:transform}
 .carousel .card.far{opacity:0;pointer-events:none;transition:none}
 .car-ctrl{display:flex;justify-content:center;align-items:center;gap:14px;margin-top:6px}
-.car-ctrl button.arrow{width:40px;height:40px;border-radius:50%;border:0;background:#fff;color:var(--blue);box-shadow:0 4px 12px rgba(31,59,99,.12);cursor:pointer;display:grid;place-items:center}
+.car-ctrl button.arrow{width:40px;height:40px;border-radius:50%;border:0;background:#fff;color:var(--blue);box-shadow:0 4px 12px rgba(60,40,120,.12);cursor:pointer;display:grid;place-items:center}
 .car-ctrl button.arrow:hover{background:var(--blue);color:#fff}
 .dots{display:flex;gap:8px}
-.dots button{width:10px;height:10px;border-radius:50%;background:#c9d6ee;border:0;cursor:pointer;transition:.3s;padding:0}
+.dots button{width:10px;height:10px;border-radius:50%;background:#d2c8ee;border:0;cursor:pointer;transition:.3s;padding:0}
 .dots button.on{background:var(--blue);width:26px;border-radius:9px}
 
 /* cards */
-.card{background:#fff;border-radius:22px;padding:28px 22px;box-shadow:0 10px 30px rgba(31,59,99,.08);position:relative}
+.card{background:#fff;border-radius:22px;padding:28px 22px;box-shadow:0 10px 30px rgba(60,40,120,.08);position:relative}
 .card .ci{width:54px;height:54px;border-radius:16px;background:var(--bg);display:grid;place-items:center;margin-bottom:16px;color:var(--blue);font-size:28px}
 .card h3{font-size:19px;margin-bottom:6px;direction:ltr;text-align:right}
 .card p{font-size:14px;color:var(--muted)}
 .card .more{display:inline-flex;gap:6px;align-items:center;margin-top:14px;color:var(--blue);font-weight:700;font-size:14px}
 .tag{position:absolute;top:18px;left:18px;font-size:12px;font-weight:700;border-radius:999px;padding:2px 12px}
 .on-tag{background:rgba(53,224,122,.2);color:#1b8f4c}
-.soon{background:#e6ebf3;color:#7a8aa5}
+.soon{background:#e8e2f4;color:#8280a6}
 .grid4{display:grid;grid-template-columns:repeat(4,1fr);gap:22px}
 .grid3{display:grid;grid-template-columns:repeat(3,1fr);gap:20px}
 .grid2{display:grid;grid-template-columns:repeat(2,1fr);gap:24px}
@@ -96,7 +96,7 @@ h2.t{font-size:30px;text-align:center;margin-bottom:10px;line-height:1.6}
 .card.big{padding:34px 28px}
 
 /* features */
-.f{background:#fff;border-radius:18px;padding:22px;display:flex;gap:14px;box-shadow:0 6px 20px rgba(31,59,99,.06)}
+.f{background:#fff;border-radius:18px;padding:22px;display:flex;gap:14px;box-shadow:0 6px 20px rgba(60,40,120,.06)}
 .f .d{flex:none;width:46px;height:46px;border-radius:14px;background:linear-gradient(135deg,var(--blue2),var(--blue));color:#fff;display:grid;place-items:center;font-size:23px}
 .f b{display:block;margin-bottom:2px}
 .f span{font-size:13.5px;color:var(--muted);display:block;line-height:1.8}
@@ -110,22 +110,22 @@ h2.t{font-size:30px;text-align:center;margin-bottom:10px;line-height:1.6}
 .checks .ico{flex:none;color:#fff;background:var(--teal);border-radius:50%;padding:4px;width:24px;height:24px;margin-top:4px}
 
 /* modes (online / local) */
-.mode{background:#fff;border-radius:24px;padding:34px 30px;box-shadow:0 10px 30px rgba(31,59,99,.08)}
+.mode{background:#fff;border-radius:24px;padding:34px 30px;box-shadow:0 10px 30px rgba(60,40,120,.08)}
 .mode .mi{width:60px;height:60px;border-radius:18px;background:linear-gradient(135deg,var(--blue2),var(--blue));color:#fff;display:grid;place-items:center;font-size:30px;margin-bottom:16px}
 .mode h3{font-size:22px;margin-bottom:8px}
 .mode p{color:var(--muted);margin-bottom:12px}
 
 /* cta */
-.cta{background:var(--navy);border-radius:28px;color:#fff;text-align:center;padding:60px 24px;box-shadow:0 20px 50px rgba(31,59,99,.35);position:relative;overflow:hidden}
+.cta{background:var(--navy);border-radius:28px;color:#fff;text-align:center;padding:60px 24px;box-shadow:0 20px 50px rgba(60,40,120,.35);position:relative;overflow:hidden}
 .cta .wrapc{position:relative;z-index:1}
 .cta h2{font-size:28px;margin-bottom:8px;line-height:1.6}
 .cta p{opacity:.88;margin-bottom:26px}
 
 /* contact */
 .contact-grid{display:grid;grid-template-columns:1.2fr 1fr;gap:30px;align-items:start}
-.form{background:#fff;border-radius:24px;padding:32px;box-shadow:0 10px 30px rgba(31,59,99,.08)}
+.form{background:#fff;border-radius:24px;padding:32px;box-shadow:0 10px 30px rgba(60,40,120,.08)}
 .form label{display:block;font-weight:600;margin:14px 0 6px;font-size:14px}
-.form input,.form select,.form textarea{width:100%;border:1.5px solid var(--line);border-radius:14px;padding:12px 14px;font-family:inherit;font-size:15px;background:#fbfcfe;color:var(--navy)}
+.form input,.form select,.form textarea{width:100%;border:1.5px solid var(--line);border-radius:14px;padding:12px 14px;font-family:inherit;font-size:15px;background:#fcfbff;color:var(--navy)}
 .form input:focus,.form select:focus,.form textarea:focus{outline:none;border-color:var(--blue2);box-shadow:0 0 0 4px rgba(47,111,196,.12)}
 .form textarea{min-height:110px;resize:vertical}
 .form .btn{margin-top:22px}
@@ -134,13 +134,13 @@ h2.t{font-size:30px;text-align:center;margin-bottom:10px;line-height:1.6}
 .note.ok{background:rgba(53,224,122,.15);color:#17703b}
 .note.warn{background:#fff6e0;color:#8a5b00}
 .channels{display:grid;gap:14px}
-.channel{display:flex;align-items:center;gap:14px;background:#fff;border-radius:18px;padding:18px 20px;box-shadow:0 6px 20px rgba(31,59,99,.06)}
+.channel{display:flex;align-items:center;gap:14px;background:#fff;border-radius:18px;padding:18px 20px;box-shadow:0 6px 20px rgba(60,40,120,.06)}
 .channel b{display:block}
 .channel span{font-size:13.5px;color:var(--muted);direction:ltr;display:block;text-align:right}
 .channel .d{flex:none;width:44px;height:44px;border-radius:14px;background:var(--bg);color:var(--blue);display:grid;place-items:center;font-size:22px}
 
 /* footer */
-footer.bot{background:#16294a;color:#c9d6ee;padding:44px 0 28px;margin-top:80px}
+footer.bot{background:#17143f;color:#d2c8ee;padding:44px 0 28px;margin-top:80px}
 footer .cols{display:grid;grid-template-columns:1.4fr 1fr 1fr;gap:30px;padding-bottom:26px;border-bottom:1px solid rgba(255,255,255,.12)}
 footer .brand b{color:#fff}
 footer h4{color:#fff;margin-bottom:10px;font-size:15px}
@@ -161,7 +161,7 @@ footer p.about{font-size:14px;margin-top:12px;max-width:340px}
  .grid3{grid-template-columns:1fr 1fr}
  .grid2{grid-template-columns:1fr}
  footer .cols{grid-template-columns:1fr 1fr}
- nav.menu{display:none;position:absolute;top:76px;right:0;left:0;background:#fff;flex-direction:column;gap:0;padding:8px 24px 18px;box-shadow:0 14px 24px rgba(31,59,99,.12)}
+ nav.menu{display:none;position:absolute;top:76px;right:0;left:0;background:#fff;flex-direction:column;gap:0;padding:8px 24px 18px;box-shadow:0 14px 24px rgba(60,40,120,.12)}
  nav.menu.open{display:flex}
  nav.menu a{padding:12px 0;border-bottom:1px solid var(--line)}
  .burger{display:flex}
@@ -249,7 +249,7 @@ p,.sub,.f span,.card p{text-wrap:pretty}
 
 /* کارت‌های لینک در صفحه‌ی اصلی + لینک دمو داخل منوی موبایل */
 a.card.link{display:block;color:inherit;transition:transform .25s,box-shadow .25s}
-a.card.link:hover{transform:translateY(-4px);box-shadow:0 16px 36px rgba(31,59,99,.14)}
+a.card.link:hover{transform:translateY(-4px);box-shadow:0 16px 36px rgba(60,40,120,.14)}
 .m-only{display:none}
 @media(max-width:600px){
  .m-only{display:block;color:var(--blue);font-weight:700;border-bottom:0!important}
@@ -270,10 +270,10 @@ a.card.link:hover{transform:translateY(-4px);box-shadow:0 16px 36px rgba(31,59,9
 .carousel{height:364px}
 .carousel .card.slide{display:block;width:300px;height:322px;top:12px;padding:12px;text-align:center;color:inherit}
 .slide .pic{position:relative;height:160px;border-radius:16px;overflow:hidden;display:grid;place-items:center}
-.pic-vet{background:linear-gradient(135deg,#1f5aa6,#2f6fc4)}
+.pic-vet{background:linear-gradient(135deg,#5b2fa6,#7a47d1)}
 .pic-lab{background:linear-gradient(135deg,#2f9e8f,#35c9a0)}
-.pic-food{background:linear-gradient(135deg,#1f3b63,#2f6fc4)}
-.pic-gym{background:linear-gradient(135deg,#2f6fc4,#2f9e8f)}
+.pic-food{background:linear-gradient(135deg,#1c1a52,#7a47d1)}
+.pic-gym{background:linear-gradient(135deg,#7a47d1,#2f9e8f)}
 .pic i{position:absolute;background:rgba(255,255,255,.14);border-radius:50%}
 .pic .b1{width:130px;height:130px;top:-44px;right:-34px}
 .pic .b2{width:84px;height:84px;bottom:-28px;left:22px}
@@ -287,12 +287,12 @@ a.card.link:hover{transform:translateY(-4px);box-shadow:0 16px 36px rgba(31,59,9
 
 /* اسلایدر تصاویر Vet Assist */
 .vs{max-width:900px;margin:0 auto}
-.vs .shot{box-shadow:0 20px 50px rgba(31,59,99,.2)}
+.vs .shot{box-shadow:0 20px 50px rgba(60,40,120,.2)}
 .vstage{position:relative;aspect-ratio:1200/750;border-radius:12px;overflow:hidden;background:var(--bg);touch-action:pan-y}
 .vslide{position:absolute;inset:0;margin:0;opacity:0;transform:scale(1.02);transition:opacity .5s,transform .5s;pointer-events:none}
 .vslide.on{opacity:1;transform:none;pointer-events:auto}
 .vslide img{width:100%;height:100%;object-fit:cover;display:block}
-.vslide figcaption{position:absolute;right:0;left:0;bottom:0;background:linear-gradient(transparent,rgba(31,59,99,.9));color:#fff;padding:36px 22px 14px;display:flex;flex-direction:column}
+.vslide figcaption{position:absolute;right:0;left:0;bottom:0;background:linear-gradient(transparent,rgba(60,40,120,.9));color:#fff;padding:36px 22px 14px;display:flex;flex-direction:column}
 .vslide figcaption span{font-size:13px;opacity:.9}
 .vs .car-ctrl{margin-top:16px}
 
@@ -330,15 +330,15 @@ footer.bot{padding:40px 0 22px}
 .hero h1 .l2{color:#fff}
 .slide .pic .tag{background:#fff}
 .slide .pic .on-tag{color:#1b8f4c}
-.slide .pic .soon{color:#6b7a95}
+.slide .pic .soon{color:#6c6890}
 
 
 /* ===== نسخه‌ی ۳ ===== */
 /* هدر: لوگو + دکمه‌ی منو؛ منو همیشه به‌صورت دکمه باز می‌شود */
 header.top .nav{position:relative}
-header.top .burger{display:flex;align-items:center;gap:10px;height:44px;padding:0 18px;background:#fff;border:1.5px solid var(--line);border-radius:999px;font-weight:700;font-size:15px;color:var(--navy);cursor:pointer;font-family:inherit;box-shadow:0 4px 12px rgba(31,59,99,.08)}
+header.top .burger{display:flex;align-items:center;gap:10px;height:44px;padding:0 18px;background:#fff;border:1.5px solid var(--line);border-radius:999px;font-weight:700;font-size:15px;color:var(--navy);cursor:pointer;font-family:inherit;box-shadow:0 4px 12px rgba(60,40,120,.08)}
 header.top .burger:hover{border-color:var(--blue2);color:var(--blue)}
-header.top nav.menu{display:none;position:absolute;top:calc(100% + 6px);left:24px;right:auto;width:300px;max-width:calc(100vw - 36px);background:#fff;border-radius:20px;box-shadow:0 20px 50px rgba(31,59,99,.22);padding:10px;flex-direction:column;gap:4px;z-index:30}
+header.top nav.menu{display:none;position:absolute;top:calc(100% + 6px);left:24px;right:auto;width:300px;max-width:calc(100vw - 36px);background:#fff;border-radius:20px;box-shadow:0 20px 50px rgba(60,40,120,.22);padding:10px;flex-direction:column;gap:4px;z-index:30}
 header.top nav.menu.open{display:flex}
 header.top nav.menu a{display:flex;align-items:center;gap:12px;padding:10px 12px;border-radius:14px;border-bottom:0;font-weight:600;font-size:15px}
 header.top nav.menu a:hover{background:var(--bg);color:var(--blue)}
@@ -379,7 +379,7 @@ a.card.link .more{margin-top:8px}
 }
 
 /* فوتر: پیوندها به شکل دکمه‌های آیکون‌دار */
-.flinks a{display:inline-flex;align-items:center;gap:8px;border:1px solid rgba(255,255,255,.22);border-radius:999px;padding:6px 16px 6px 8px;font-size:14px;color:#dbe5f7}
+.flinks a{display:inline-flex;align-items:center;gap:8px;border:1px solid rgba(255,255,255,.22);border-radius:999px;padding:6px 16px 6px 8px;font-size:14px;color:#ddd3f4}
 .flinks a:hover{background:rgba(255,255,255,.1);color:#fff}
 .flinks .mi{width:30px;height:30px;border-radius:50%;background:rgba(255,255,255,.12);color:#fff;font-size:16px}
 .flinks{gap:10px}
@@ -388,7 +388,7 @@ a.card.link .more{margin-top:8px}
 .social a:hover{background:none}
 .social .sc{width:50px;height:50px;border-radius:50%;border:1.5px solid rgba(255,255,255,.4);display:grid;place-items:center;font-size:24px;color:#fff;transition:.25s}
 .social a:hover .sc{background:var(--green);color:var(--navy);border-color:var(--green)}
-.social .sl{font-size:12.5px;color:#c9d6ee}
+.social .sl{font-size:12.5px;color:#d2c8ee}
 .social a.off{opacity:.5}
 .social a.off:hover .sc{background:none;color:#fff;border-color:rgba(255,255,255,.4)}
 @media(max-width:600px){.social{gap:14px}.social .sc{width:44px;height:44px;font-size:21px}.flinks a{font-size:13px}}
@@ -415,15 +415,15 @@ footer.bot{margin-top:40px}
 /* ================= نسخه‌ی ۴: سبک کارتی و نوار قرص‌شکل ================= */
 body{background:var(--bg) url(pattern.svg)}
 header.top{position:sticky;top:0;z-index:40;background:linear-gradient(var(--bg) 72%,rgba(243,246,251,0));box-shadow:none;padding:10px 0 12px}
-.hcard{background:#fff;border-radius:26px;box-shadow:0 12px 34px rgba(31,59,99,.12);padding:12px 14px 12px;border:1px solid #e8eef8}
+.hcard{background:#fff;border-radius:26px;box-shadow:0 12px 34px rgba(60,40,120,.12);padding:12px 14px 12px;border:1px solid #ebe5f8}
 .hrow{display:flex;align-items:center;justify-content:space-between;gap:10px;margin-bottom:10px;overflow:hidden;max-height:70px;transition:max-height .3s,margin .3s,opacity .3s}
 header.top.compact .hrow{max-height:0;margin-bottom:0;opacity:0}
 .badge{background:var(--navy);color:#fff;border-radius:999px;padding:8px 18px;font-size:13px;font-weight:700;white-space:nowrap}
 .pills{display:flex;gap:4px;background:var(--bg);border-radius:999px;padding:6px;overflow-x:auto;scrollbar-width:none;-webkit-overflow-scrolling:touch}
 .pills::-webkit-scrollbar{display:none}
-.pills a{flex:none;padding:10px 18px;border-radius:999px;font-weight:700;font-size:15px;color:#4a5f82;white-space:nowrap;transition:background .2s,color .2s}
-.pills a:hover{background:#e3ebf8;color:var(--blue)}
-.pills a.on{background:var(--blue);color:#fff;box-shadow:0 6px 14px rgba(31,90,166,.3)}
+.pills a{flex:none;padding:10px 18px;border-radius:999px;font-weight:700;font-size:15px;color:#4f4a7e;white-space:nowrap;transition:background .2s,color .2s}
+.pills a:hover{background:#e9e2f7;color:var(--blue)}
+.pills a.on{background:var(--blue);color:#fff;box-shadow:0 6px 14px rgba(91,47,166,.3)}
 @media(min-width:760px){.pills{justify-content:center}}
 @media(max-width:600px){
  .hcard{border-radius:22px;padding:10px 10px}
@@ -446,11 +446,11 @@ header.top.compact .hrow{max-height:0;margin-bottom:0;opacity:0}
 footer.bot{padding-bottom:96px;border-radius:30px 30px 0 0}
 
 /* کارت نرم دورِ اسلایدر محصولات */
-.soft{background:rgba(255,255,255,.7);border:1px solid #dfe9f7;border-radius:30px;padding:26px 6px 14px;box-shadow:0 10px 30px rgba(31,59,99,.06)}
+.soft{background:rgba(255,255,255,.7);border:1px solid #e4dcf3;border-radius:30px;padding:26px 6px 14px;box-shadow:0 10px 30px rgba(60,40,120,.06)}
 .soft .t{padding:0 10px}
 .soft .sub{padding:0 14px}
 .car-wrap{position:relative}
-.car-a{position:absolute;top:44%;z-index:6;width:42px;height:42px;border-radius:50%;border:0;background:var(--navy);color:#fff;display:grid;place-items:center;cursor:pointer;box-shadow:0 8px 18px rgba(31,59,99,.3);font-size:20px}
+.car-a{position:absolute;top:44%;z-index:6;width:42px;height:42px;border-radius:50%;border:0;background:var(--navy);color:#fff;display:grid;place-items:center;cursor:pointer;box-shadow:0 8px 18px rgba(60,40,120,.3);font-size:20px}
 .car-a:hover{background:var(--blue)}
 .car-a-r{right:10px}
 .car-a-l{left:10px}
@@ -460,11 +460,11 @@ footer.bot{padding-bottom:96px;border-radius:30px 30px 0 0}
 /* کارت‌های سرمه‌ای قابل کشیدن */
 .hscroll{display:flex;gap:14px;overflow-x:auto;scroll-snap-type:x mandatory;padding:4px 2px 14px;scrollbar-width:none;-webkit-overflow-scrolling:touch}
 .hscroll::-webkit-scrollbar{display:none}
-.hscroll a.card.link{flex:1 0 280px;scroll-snap-align:center;background:linear-gradient(135deg,#1f3b63,#22487a);color:#fff;position:relative;overflow:hidden}
+.hscroll a.card.link{flex:1 0 280px;scroll-snap-align:center;background:linear-gradient(135deg,#1c1a52,#3d2f8f);color:#fff;position:relative;overflow:hidden}
 .hscroll a.card.link::after{content:"";position:absolute;width:120px;height:120px;border-radius:50%;background:rgba(255,255,255,.06);bottom:-40px;left:-30px}
 .hscroll a.card.link .ci{background:rgba(255,255,255,.12);color:#fff}
 .hscroll a.card.link h3{color:#fff}
-.hscroll a.card.link p{color:#c9d6ee}
+.hscroll a.card.link p{color:#d2c8ee}
 .hscroll a.card.link .more{color:var(--green)}
 
 /* کارت کرم */
@@ -476,12 +476,12 @@ footer.bot{padding-bottom:96px;border-radius:30px 30px 0 0}
 }
 
 /* ===== هیرو رسمی‌تر و کوچک‌تر ===== */
-.hero,.page-hero{background:linear-gradient(135deg,#14264a 0%,#1f3b63 60%,#24467a 100%);border:1px solid rgba(255,255,255,.08)}
+.hero,.page-hero{background:linear-gradient(135deg,#14123d 0%,#1c1a52 60%,#4a34a0 100%);border:1px solid rgba(255,255,255,.08)}
 .hero .deco,.page-hero .deco{display:none}
 .hero .wrap{padding-top:40px;padding-bottom:38px}
 .hero h1{font-size:34px;line-height:1.55;margin-bottom:12px}
 .hero p{font-size:15.5px;line-height:1.9;margin-bottom:14px;max-width:600px}
-.rot{font-size:15px;min-height:2.8em;color:#cfe0fa;font-weight:600;gap:10px}
+.rot{font-size:15px;min-height:2.8em;color:#dcd2f7;font-weight:600;gap:10px}
 .rot span::before{content:"";display:inline-block;width:8px;height:8px;border-radius:50%;background:var(--green);margin-left:10px;vertical-align:middle}
 .page-hero .wrap{padding-top:34px;padding-bottom:34px}
 .page-hero h1{font-size:30px}
@@ -510,7 +510,7 @@ footer.bot{padding-bottom:96px;border-radius:30px 30px 0 0}
 .hero h1{font-size:28px}
 .hero p{font-size:14.5px;margin-bottom:0}
 .rotbar{margin-top:12px}
-.rotbar .rot{background:#fff;border:1px solid #e3ebf8;border-radius:999px;box-shadow:0 6px 18px rgba(31,59,99,.08);padding:9px 18px;min-height:0;color:var(--navy);font-size:14px;max-width:640px}
+.rotbar .rot{background:#fff;border:1px solid #e9e2f7;border-radius:999px;box-shadow:0 6px 18px rgba(60,40,120,.08);padding:9px 18px;min-height:0;color:var(--navy);font-size:14px;max-width:640px}
 .rotbar .rot span{display:block}
 .rotbar .rot span::before{margin-left:8px}
 footer.bot{padding:22px 0 14px;margin-top:28px}
@@ -549,10 +549,31 @@ footer.bot .copy{margin-top:2px;padding-top:8px}
 .adv.mini .adv-t{max-width:0;opacity:0}
 .adv.open .adv-btn{padding:0 20px 0 16px;gap:8px}
 .adv.open .adv-t{max-width:80px;opacity:1}
-.adv-panel{background:#fff;border-radius:20px;padding:8px;box-shadow:0 14px 34px rgba(31,59,99,.25);border:1px solid #e3ebf8;display:flex;flex-direction:column;gap:2px;min-width:200px}
+.adv-panel{background:#fff;border-radius:20px;padding:8px;box-shadow:0 14px 34px rgba(60,40,120,.25);border:1px solid #e9e2f7;display:flex;flex-direction:column;gap:2px;min-width:200px}
 .adv-panel[hidden]{display:none}
 .adv-panel a{display:flex;align-items:center;gap:10px;padding:11px 14px;border-radius:14px;font-weight:700;font-size:14.5px;color:var(--navy)}
-.adv-panel a:hover{background:#eef3fb}
+.adv-panel a:hover{background:#f0eaf9}
 .adv-panel a .ico{font-size:20px;color:var(--teal)}
 .adv-panel a.off{opacity:.55}
 footer.bot{padding-bottom:70px}
+
+/* ===== لوگوی جدید Lotus Assist ===== */
+.brand img{width:auto!important;height:38px!important}
+.brand b{letter-spacing:.3px;font-style:normal}
+.brand b i{font-style:normal;color:#5b2fa6}
+footer.bot .brand img{height:34px!important}
+footer.bot .brand b i{color:#b99aff}
+footer.bot .brand small{color:#c3b9e6}
+footer.bot .brand img{background:#fff;border-radius:14px;padding:4px 8px;box-sizing:content-box}
+
+/* ===== رنگ هیرو از لوگو ===== */
+.hero,.page-hero{background:linear-gradient(135deg,#161447 0%,#2d2480 55%,#5b2fa6 100%);border:1px solid rgba(255,255,255,.1)}
+.hero p,.page-hero p{color:#e4dcfb}
+
+/* ===== نشان ساده در هدر/فوتر، نشان کامل در درباره ما ===== */
+.brand img{height:34px!important;width:auto!important}
+footer.bot .brand img{background:none;padding:0;border-radius:0;height:32px!important}
+.logobox{background:#fff;border:1px solid #e9e2f7;border-radius:26px;box-shadow:0 12px 34px rgba(60,40,120,.08);padding:18px 18px 22px;text-align:center}
+.logobox img{max-width:360px;width:100%;height:auto;margin:0 auto}
+.logobox p{margin:8px auto 0;max-width:520px;font-size:14px;color:#4f4a7e;line-height:1.9}
+footer.bot .foot{gap:12px!important}
