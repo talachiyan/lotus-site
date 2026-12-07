@@ -667,3 +667,28 @@ html.lb-on{overflow:hidden}
 header.top .hrow{overflow:visible}
 @media(max-width:767px){header.top .brand img:not(.brand-big){transform:translateY(0)}}
 @media(max-width:767px){header.top{top:-62px}}
+
+/* ===== هدر یک‌ردیفه (تبلت/دسکتاپ) و hero روشن ===== */
+.hcta{display:none}
+@media(min-width:768px){
+ header.top,header.top{top:0!important}
+ header.top{padding:8px 0 8px}
+ header.top .hcard{display:flex;align-items:center;gap:18px;padding:8px 20px;border-radius:26px;background:#fff}
+ header.top .hrow{display:contents}
+ header.top .hcta{display:inline-flex;order:1;flex:none;background:linear-gradient(135deg,#5b2fa6,#7a47d1);color:#fff;border-radius:999px;padding:10px 22px;font-weight:700;font-size:14.5px;white-space:nowrap;box-shadow:0 6px 16px rgba(91,47,166,.28)}
+ header.top .pills{order:2;flex:1;max-width:none;margin:0;justify-content:center}
+ header.top .brand{order:3;flex:none;margin:0}
+ header.top .brand-big{height:72px!important;margin:0}
+}
+@media(min-width:1100px){header.top .brand-big{height:84px!important}header.top .pills a{padding:9px 24px!important}}
+.hero,.page-hero{background:radial-gradient(circle at 12% 0%,rgba(122,71,209,.16),transparent 45%),radial-gradient(circle at 95% 100%,rgba(91,47,166,.10),transparent 40%),linear-gradient(180deg,#f7f3ff,#fff)!important;border:1px solid #e9e2f7!important;box-shadow:0 10px 30px rgba(60,40,120,.07);color:var(--navy)}
+.hero h1,.page-hero h1,.hero h1 .l2{color:#1c1a52!important}
+.hero h1 span.hl,.hero h1 span{color:#7a47d1!important}
+.hero p,.page-hero p{color:#4a456f!important}
+.hero .wrap{max-width:760px!important;margin:0 auto}
+.hero .btns{justify-content:center;margin:18px 0 14px}
+.hero .btn-ghost{background:#fff}
+.chips{list-style:none;display:flex;flex-wrap:wrap;justify-content:center;gap:8px;margin:0;padding:0}
+.chips li{background:#fff;border:1px solid #e3d9f6;color:#4a34a0;border-radius:999px;padding:6px 14px;font-size:13px;font-weight:600}
+.chips li::before{content:"";display:inline-block;width:7px;height:7px;border-radius:50%;background:#7a47d1;margin-left:8px}
+@media(max-width:767px){.hero .btns{margin:14px 0 12px}.chips li{font-size:12px;padding:5px 11px}}
