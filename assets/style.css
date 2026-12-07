@@ -666,3 +666,4 @@ html.lb-on{overflow:hidden}
 }
 header.top .hrow{overflow:visible}
 @media(max-width:767px){header.top .brand img:not(.brand-big){transform:translateY(0)}}
+@media(max-width:767px){header.top{top:-62px}}
