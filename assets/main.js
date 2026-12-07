@@ -21,14 +21,9 @@
     window.addEventListener('resize', closeMenu);
   }
 
-  /* هدر: با اسکرول فقط نوار قرص‌شکل می‌ماند؛ دکمه‌ی فعال وسط نوار قرار می‌گیرد */
+  /* هدر: ارتفاع ثابت (بدون جمع‌شدن) تا موقع اسکرول صفحه نپرد */
   var hdr = document.querySelector('header.top');
   if (hdr) {
-    var tick = false;
-    window.addEventListener('scroll', function () {
-      if (tick) return; tick = true;
-      requestAnimationFrame(function () { hdr.classList.toggle('compact', window.scrollY > 60); tick = false; });
-    }, { passive: true });
     var on = hdr.querySelector('.pills a.on');
     if (on && on.scrollIntoView) { try { on.scrollIntoView({ block: 'nearest', inline: 'center' }); } catch (e) {} }
   }

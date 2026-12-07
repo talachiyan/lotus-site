@@ -417,7 +417,6 @@ body{background:var(--bg) url(pattern.svg)}
 header.top{position:sticky;top:0;z-index:40;background:linear-gradient(var(--bg) 72%,rgba(243,246,251,0));box-shadow:none;padding:10px 0 12px}
 .hcard{background:#fff;border-radius:26px;box-shadow:0 12px 34px rgba(60,40,120,.12);padding:12px 14px 12px;border:1px solid #ebe5f8}
 .hrow{display:flex;align-items:center;justify-content:space-between;gap:10px;margin-bottom:10px;overflow:hidden;max-height:70px;transition:max-height .3s,margin .3s,opacity .3s}
-header.top.compact .hrow{max-height:0;margin-bottom:0;opacity:0}
 .badge{background:var(--navy);color:#fff;border-radius:999px;padding:8px 18px;font-size:13px;font-weight:700;white-space:nowrap}
 .pills{display:flex;gap:4px;background:var(--bg);border-radius:999px;padding:6px;overflow-x:auto;scrollbar-width:none;-webkit-overflow-scrolling:touch}
 .pills::-webkit-scrollbar{display:none}
@@ -643,3 +642,5 @@ header.top .brand div{padding-top:1px}
 .lb-x{position:absolute;top:14px;left:14px;width:42px;height:42px;border-radius:50%;border:1.5px solid rgba(255,255,255,.5);background:rgba(255,255,255,.12);color:#fff;font-size:18px;cursor:pointer}
 html.lb-on{overflow:hidden}
 .adv{z-index:60}
+.page-hero .wrap{padding-top:22px;padding-bottom:22px}
+@media(max-width:600px){.page-hero .wrap{padding-top:16px;padding-bottom:16px}}
